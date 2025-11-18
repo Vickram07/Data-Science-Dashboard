@@ -1,0 +1,106 @@
+customer_id,name,age,gender,income,credit_score,purchase_amount,product_category,purchase_date,satisfaction_rating,email,phone,city,state,country,is_premium,num_purchases,last_purchase_days,account_balance,loyalty_points
+1,John Smith,35,Male,75000,720,1250.50,Electronics,2024-01-15,4.5,john.smith@email.com,555-0101,New York,NY,USA,Yes,12,5,2500.75,1200
+2,Jane Doe,28,Female,62000,680,890.25,Clothing,2024-01-18,4.2,jane.doe@email.com,555-0102,Los Angeles,CA,USA,No,8,3,1800.50,850
+3,Bob Johnson,45,Male,95000,750,2100.00,Electronics,2024-01-20,4.8,bob.j@email.com,555-0103,Chicago,IL,USA,Yes,25,2,5200.00,2500
+4,Alice Williams,32,Female,58000,650,450.75,Books,2024-01-22,3.9,alice.w@email.com,555-0104,Houston,TX,USA,No,5,8,950.25,450
+5,Charlie Brown,52,Male,110000,780,3500.00,Furniture,2024-01-25,5.0,charlie.b@email.com,555-0105,Phoenix,AZ,USA,Yes,18,1,8500.00,3200
+6,Diana Prince,29,Female,,695,1100.50,Electronics,2024-01-28,4.3,diana.p@email.com,555-0106,Philadelphia,PA,USA,No,10,4,2200.00,980
+7,Edward Norton,41,Male,82000,710,1650.00,Sports,2024-02-01,4.6,edward.n@email.com,555-0107,San Antonio,TX,USA,Yes,15,7,3800.00,1650
+8,Fiona Green,36,Female,71000,,980.25,Clothing,2024-02-03,4.1,fiona.g@email.com,555-0108,San Diego,CA,USA,No,9,6,1950.00,890
+9,George Harris,48,Male,88000,730,1890.00,Electronics,2024-02-05,4.7,george.h@email.com,555-0109,Dallas,TX,USA,Yes,20,3,4200.00,1980
+10,Helen Clark,31,Female,64000,670,720.50,Books,2024-02-08,3.8,,555-0110,San Jose,CA,USA,No,6,9,1100.00,620
+11,Ian Mitchell,55,Male,125000,800,4200.00,Furniture,2024-02-10,5.0,ian.m@email.com,555-0111,Austin,TX,USA,Yes,30,2,9800.00,4100
+12,Julia Roberts,27,Female,56000,640,380.00,Clothing,2024-02-12,3.5,julia.r@email.com,,Jacksonville,FL,USA,No,4,12,750.00,350
+13,Kevin Lee,39,Male,79000,705,1420.00,Sports,2024-02-15,4.4,kevin.l@email.com,555-0113,Fort Worth,TX,USA,Yes,14,5,3200.00,1380
+14,Laura Martinez,33,Female,67000,685,850.75,Electronics,2024-02-18,4.0,laura.m@email.com,555-0114,Columbus,OH,USA,No,7,7,1650.00,780
+15,Michael Davis,44,Male,92000,740,2250.00,Furniture,2024-02-20,4.9,michael.d@email.com,555-0115,Charlotte,NC,USA,Yes,22,1,5800.00,2400
+16,Nancy Wilson,30,Female,61000,660,620.50,Books,2024-02-22,3.7,nancy.w@email.com,555-0116,San Francisco,CA,USA,No,5,10,1050.00,550
+17,Oliver Taylor,50,Male,105000,770,3100.00,Electronics,2024-02-25,4.8,oliver.t@email.com,555-0117,Indianapolis,IN,USA,Yes,28,3,7200.00,3050
+18,Patricia Anderson,26,,54000,630,420.00,Clothing,2024-02-28,3.6,patricia.a@email.com,555-0118,Seattle,WA,USA,No,3,15,680.00,380
+19,Quincy Thomas,47,Male,87000,725,1780.00,Sports,2024-03-02,4.5,quincy.t@email.com,555-0119,Denver,CO,USA,Yes,17,4,4100.00,1720
+20,Rachel Jackson,34,Female,69000,690,950.25,Electronics,2024-03-05,4.2,rachel.j@email.com,555-0120,Washington,DC,USA,No,8,6,1850.00,880
+1,John Smith,35,Male,75000,720,1250.50,Electronics,2024-01-15,4.5,john.smith@email.com,555-0101,New York,NY,USA,Yes,12,5,2500.75,1200
+21,Samuel White,42,Male,84000,715,1580.00,Furniture,2024-03-08,4.6,samuel.w@email.com,555-0121,Boston,MA,USA,Yes,16,8,3600.00,1550
+22,Teresa Harris,29,Female,59000,655,580.75,Books,2024-03-10,3.9,teresa.h@email.com,555-0122,Nashville,TN,USA,No,6,11,980.00,520
+23,Ulysses Martin,51,Male,98000,755,2680.00,Electronics,2024-03-12,4.7,ulysses.m@email.com,555-0123,Detroit,MI,USA,Yes,24,2,6200.00,2650
+24,Victoria Thompson,28,Female,57000,645,490.00,Clothing,2024-03-15,3.8,victoria.t@email.com,555-0124,Portland,OR,USA,No,4,13,820.00,450
+25,William Garcia,46,Male,91000,735,2050.00,Sports,2024-03-18,4.8,william.g@email.com,555-0125,Las Vegas,NV,USA,Yes,21,3,4900.00,2100
+26,Xena Rodriguez,32,Female,66000,675,780.50,Electronics,2024-03-20,4.1,xena.r@email.com,555-0126,Memphis,TN,USA,No,7,9,1520.00,720
+27,Yuri Martinez,38,Male,81000,710,1520.00,Furniture,2024-03-22,4.5,yuri.m@email.com,555-0127,Louisville,KY,USA,Yes,15,6,3500.00,1480
+28,Zoe Lopez,25,Female,,620,350.00,Books,2024-03-25,3.4,zoe.l@email.com,555-0128,Baltimore,MD,USA,No,3,16,620.00,320
+29,Adam Hernandez,49,Male,96000,745,2380.00,Electronics,2024-03-28,4.9,adam.h@email.com,555-0129,Milwaukee,WI,USA,Yes,23,1,5600.00,2350
+30,Betty Gonzalez,31,Female,63000,665,680.25,Clothing,2024-03-30,4.0,betty.g@email.com,555-0130,Albuquerque,NM,USA,No,6,10,1180.00,640
+2,Jane Doe,28,Female,62000,680,890.25,Clothing,2024-01-18,4.2,jane.doe@email.com,555-0102,Los Angeles,CA,USA,No,8,3,1800.50,850
+31,Carlos Wilson,43,Male,86000,720,1720.00,Sports,2024-04-02,4.6,carlos.w@email.com,555-0131,Tucson,AZ,USA,Yes,18,7,3950.00,1680
+32,Deborah Moore,27,Female,55000,635,440.00,Books,2024-04-05,3.7,deborah.m@email.com,555-0132,Fresno,CA,USA,No,4,14,780.00,410
+33,Eric Taylor,54,Male,115000,785,3850.00,Furniture,2024-04-08,5.0,eric.t@email.com,555-0133,Sacramento,CA,USA,Yes,32,2,9200.00,3800
+34,Frances Anderson,30,Female,60000,650,590.50,Electronics,2024-04-10,3.9,frances.a@email.com,555-0134,Kansas City,MO,USA,No,5,12,1020.00,560
+35,Gregory Thomas,40,Male,83000,712,1620.00,Sports,2024-04-12,4.5,gregory.t@email.com,555-0135,Mesa,AZ,USA,Yes,16,5,3700.00,1590
+36,Hannah Jackson,26,Female,53000,625,380.75,Clothing,2024-04-15,3.6,hannah.j@email.com,555-0136,Atlanta,GA,USA,No,3,17,650.00,350
+37,Isaac White,48,Male,94000,738,2180.00,Electronics,2024-04-18,4.7,isaac.w@email.com,555-0137,Colorado Springs,CO,USA,Yes,22,3,5100.00,2150
+38,Jennifer Harris,33,Female,68000,682,820.00,Books,2024-04-20,4.1,jennifer.h@email.com,555-0138,Raleigh,NC,USA,No,7,8,1480.00,760
+39,Kenneth Martin,45,Male,89000,728,1950.00,Furniture,2024-04-22,4.8,kenneth.m@email.com,555-0139,Omaha,NE,USA,Yes,20,4,4600.00,1920
+40,Linda Thompson,29,Female,58000,648,520.50,Clothing,2024-04-25,3.8,linda.t@email.com,555-0140,Miami,FL,USA,No,5,13,890.00,480
+3,Bob Johnson,45,Male,95000,750,2100.00,Electronics,2024-01-20,4.8,bob.j@email.com,555-0103,Chicago,IL,USA,Yes,25,2,5200.00,2500
+41,Marcus Garcia,52,Male,108000,775,3280.00,Electronics,2024-04-28,4.9,marcus.g@email.com,555-0141,Oakland,CA,USA,Yes,27,2,7600.00,3250
+42,Nina Rodriguez,28,Female,56000,638,460.00,Books,2024-05-01,3.7,nina.r@email.com,555-0142,Minneapolis,MN,USA,No,4,15,810.00,430
+43,Oscar Martinez,41,Male,85000,718,1680.00,Sports,2024-05-03,4.6,oscar.m@email.com,555-0143,Tulsa,OK,USA,Yes,17,6,3850.00,1650
+44,Pamela Lopez,32,Female,65000,672,750.25,Electronics,2024-05-05,4.0,pamela.l@email.com,555-0144,Cleveland,OH,USA,No,6,9,1380.00,700
+45,Quentin Hernandez,47,Male,93000,742,2220.00,Furniture,2024-05-08,4.8,quentin.h@email.com,555-0145,Wichita,KS,USA,Yes,21,3,5300.00,2200
+46,Rosa Gonzalez,27,Female,54000,628,410.00,Clothing,2024-05-10,3.6,rosa.g@email.com,555-0146,Arlington,TX,USA,No,3,18,720.00,380
+47,Steven Wilson,50,Male,102000,765,2980.00,Electronics,2024-05-12,4.9,steven.w@email.com,555-0147,New Orleans,LA,USA,Yes,26,1,6900.00,2950
+48,Tina Moore,31,Female,62000,662,640.50,Books,2024-05-15,3.9,tina.m@email.com,555-0148,Bakersfield,CA,USA,No,5,11,1120.00,610
+49,Ursula Taylor,44,Male,88000,726,1850.00,Sports,2024-05-18,4.7,ursula.t@email.com,555-0149,Tampa,FL,USA,Yes,19,4,4300.00,1820
+50,Vincent Anderson,34,Female,67000,678,880.75,Electronics,2024-05-20,4.2,vincent.a@email.com,555-0150,Honolulu,HI,USA,No,7,7,1720.00,840
+51,Wendy Thomas,37,Male,80000,708,1480.00,Furniture,2024-05-22,4.5,wendy.t@email.com,555-0151,Anaheim,CA,USA,Yes,15,8,3400.00,1450
+52,Xavier Jackson,26,Female,52000,618,340.00,Clothing,2024-05-25,3.5,xavier.j@email.com,555-0152,Santa Ana,CA,USA,No,2,20,580.00,310
+53,Yvonne White,49,Male,97000,748,2450.00,Electronics,2024-05-28,4.8,yvonne.w@email.com,555-0153,St. Louis,MO,USA,Yes,24,2,5700.00,2420
+54,Zachary Harris,30,Female,59000,652,560.50,Books,2024-05-30,3.8,zachary.h@email.com,555-0154,Corpus Christi,TX,USA,No,4,14,950.00,520
+55,Amanda Martin,42,Male,87000,722,1780.00,Sports,2024-06-02,4.6,amanda.m@email.com,555-0155,Riverside,CA,USA,Yes,18,5,4050.00,1750
+56,Brandon Thompson,29,Female,57000,642,480.25,Electronics,2024-06-05,3.9,brandon.t@email.com,555-0156,Lexington,KY,USA,No,4,13,850.00,460
+57,Catherine Garcia,46,Male,91000,732,2080.00,Furniture,2024-06-08,4.7,catherine.g@email.com,555-0157,Stockton,CA,USA,Yes,20,3,4950.00,2050
+58,Daniel Rodriguez,28,Female,55000,632,420.50,Clothing,2024-06-10,3.7,daniel.r@email.com,555-0158,Pittsburgh,PA,USA,No,3,16,740.00,400
+59,Emily Martinez,51,Male,104000,768,3120.00,Electronics,2024-06-12,4.9,emily.m@email.com,555-0159,Anchorage,AK,USA,Yes,28,1,7300.00,3080
+60,Frank Lopez,32,Female,64000,668,720.00,Books,2024-06-15,4.0,frank.l@email.com,555-0160,Cincinnati,OH,USA,No,6,10,1280.00,680
+61,Grace Hernandez,39,Male,82000,714,1580.00,Sports,2024-06-18,4.5,grace.h@email.com,555-0161,Henderson,NV,USA,Yes,16,6,3650.00,1550
+62,Henry Gonzalez,27,Female,53000,622,390.00,Clothing,2024-06-20,3.6,henry.g@email.com,555-0162,Greensboro,NC,USA,No,3,19,680.00,370
+63,Irene Wilson,45,Male,90000,734,2020.00,Electronics,2024-06-22,4.8,irene.w@email.com,555-0163,Plano,TX,USA,Yes,21,4,4800.00,1990
+64,James Moore,31,Female,61000,658,610.50,Books,2024-06-25,3.9,james.m@email.com,555-0164,Newark,NJ,USA,No,5,12,1080.00,580
+65,Karen Taylor,43,Male,86000,720,1720.00,Furniture,2024-06-28,4.6,karen.t@email.com,555-0165,Lincoln,NE,USA,Yes,18,7,3950.00,1680
+66,Larry Anderson,28,Female,56000,636,450.25,Electronics,2024-07-01,3.8,larry.a@email.com,555-0166,Orlando,FL,USA,No,4,15,820.00,440
+67,Monica Thomas,48,Male,95000,746,2320.00,Sports,2024-07-03,4.7,monica.t@email.com,555-0167,Chula Vista,CA,USA,Yes,23,3,5450.00,2290
+68,Nathan Jackson,30,Female,60000,654,580.00,Clothing,2024-07-05,3.9,nathan.j@email.com,555-0168,Irvine,CA,USA,No,5,13,1010.00,550
+69,Olivia White,44,Male,89000,728,1920.00,Electronics,2024-07-08,4.8,olivia.w@email.com,555-0169,Fort Wayne,IN,USA,Yes,20,4,4550.00,1890
+70,Peter Harris,29,Female,58000,646,510.50,Books,2024-07-10,3.8,peter.h@email.com,555-0170,Jersey City,NJ,USA,No,4,14,880.00,490
+71,Quinn Martin,52,Male,106000,772,3180.00,Furniture,2024-07-12,4.9,quinn.m@email.com,555-0171,Durham,NC,USA,Yes,29,2,7500.00,3150
+72,Rebecca Thompson,27,Female,54000,626,400.00,Clothing,2024-07-15,3.6,rebecca.t@email.com,555-0172,St. Petersburg,FL,USA,No,3,17,710.00,380
+73,Scott Garcia,41,Male,84000,716,1650.00,Sports,2024-07-18,4.6,scott.g@email.com,555-0173,Laredo,TX,USA,Yes,17,6,3800.00,1620
+74,Tiffany Rodriguez,32,Female,66000,674,760.25,Electronics,2024-07-20,4.1,tiffany.r@email.com,555-0174,Buffalo,NY,USA,No,6,9,1420.00,730
+75,Ulysses Martinez,46,Male,92000,736,2120.00,Furniture,2024-07-22,4.8,ulysses.m2@email.com,555-0175,Chandler,AZ,USA,Yes,22,3,5050.00,2090
+76,Vanessa Lopez,28,Female,57000,640,470.00,Books,2024-07-25,3.7,vanessa.l@email.com,555-0176,Lubbock,TX,USA,No,4,16,830.00,450
+77,Walter Hernandez,50,Male,100000,760,2880.00,Electronics,2024-07-28,4.9,walter.h@email.com,555-0177,Scottsdale,AZ,USA,Yes,25,1,6700.00,2850
+78,Xandra Gonzalez,31,Female,62000,664,650.50,Clothing,2024-07-30,4.0,xandra.g@email.com,555-0178,Reno,NV,USA,No,5,11,1150.00,620
+79,Yale Wilson,40,Male,83000,713,1590.00,Sports,2024-08-02,4.5,yale.w@email.com,555-0179,Glendale,AZ,USA,Yes,16,8,3680.00,1560
+80,Zelda Moore,29,Female,59000,650,540.25,Electronics,2024-08-05,3.9,zelda.m@email.com,555-0180,Gilbert,AZ,USA,No,5,13,970.00,520
+81,Aaron Taylor,44,Male,88000,724,1820.00,Furniture,2024-08-08,4.7,aaron.t@email.com,555-0181,Hialeah,FL,USA,Yes,19,4,4250.00,1790
+82,Brenda Anderson,27,Female,55000,630,430.00,Books,2024-08-10,3.7,brenda.a@email.com,555-0182,Garland,TX,USA,No,3,18,760.00,410
+83,Craig Thomas,49,Male,96000,750,2420.00,Electronics,2024-08-12,4.8,craig.t@email.com,555-0183,Irving,TX,USA,Yes,24,2,5650.00,2390
+84,Donna Jackson,30,Female,60000,656,590.50,Clothing,2024-08-15,3.9,donna.j@email.com,555-0184,Chesapeake,VA,USA,No,5,12,1030.00,570
+85,Ethan White,43,Male,87000,721,1750.00,Sports,2024-08-18,4.6,ethan.w@email.com,555-0185,North Las Vegas,NV,USA,Yes,18,5,4000.00,1720
+86,Faith Harris,28,Female,56000,638,460.25,Electronics,2024-08-20,3.8,faith.h@email.com,555-0186,Winston-Salem,NC,USA,No,4,15,840.00,450
+87,Gary Martin,51,Male,103000,766,3050.00,Furniture,2024-08-22,4.9,gary.m@email.com,555-0187,Norfolk,VA,USA,Yes,27,1,7100.00,3020
+88,Holly Thompson,31,Female,63000,666,680.00,Books,2024-08-25,4.0,holly.t@email.com,555-0188,Fremont,CA,USA,No,6,10,1220.00,660
+89,Ivan Garcia,42,Male,85000,718,1680.00,Sports,2024-08-28,4.6,ivan.g@email.com,555-0189,Boise,ID,USA,Yes,17,7,3850.00,1650
+90,Jessica Rodriguez,29,Female,58000,644,500.50,Clothing,2024-08-30,3.8,jessica.r@email.com,555-0190,Richmond,VA,USA,No,4,14,870.00,480
+91,Kyle Martinez,45,Male,90000,730,1980.00,Electronics,2024-09-02,4.7,kyle.m@email.com,555-0191,Spokane,WA,USA,Yes,20,4,4650.00,1950
+92,Lisa Lopez,28,Female,57000,641,480.00,Books,2024-09-05,3.8,lisa.l@email.com,555-0192,Baton Rouge,LA,USA,No,4,16,850.00,470
+93,Mark Hernandez,48,Male,94000,744,2280.00,Furniture,2024-09-08,4.8,mark.h@email.com,555-0193,Des Moines,IA,USA,Yes,22,3,5350.00,2250
+94,Nicole Gonzalez,30,Female,61000,660,620.25,Electronics,2024-09-10,4.0,nicole.g@email.com,555-0194,Tacoma,WA,USA,No,5,11,1100.00,600
+95,Owen Wilson,44,Male,89000,726,1880.00,Sports,2024-09-12,4.7,owen.w@email.com,555-0195,Modesto,CA,USA,Yes,19,5,4400.00,1850
+96,Paula Moore,27,Female,54000,628,410.50,Clothing,2024-09-15,3.7,paula.m@email.com,555-0196,Fontana,CA,USA,No,3,19,730.00,400
+97,Quincy Taylor,50,Male,101000,762,2920.00,Electronics,2024-09-18,4.9,quincy.t2@email.com,555-0197,Moreno Valley,CA,USA,Yes,26,2,6850.00,2890
+98,Rita Anderson,31,Female,62000,663,660.00,Books,2024-09-20,3.9,rita.a@email.com,555-0198,Huntington Beach,CA,USA,No,5,13,1170.00,640
+99,Steve Thomas,43,Male,86000,719,1710.00,Furniture,2024-09-22,4.6,steve.t@email.com,555-0199,Fayetteville,NC,USA,Yes,18,6,3920.00,1680
+100,Tracy Jackson,29,Female,59000,649,550.25,Electronics,2024-09-25,3.9,tracy.j@email.com,555-0200,Columbus,GA,USA,No,5,12,990.00,540
+101,ERROR_ROW,999,Invalid,9999999,999,99999.99,INVALID,2099-99-99,9.9,invalid@@@email,999-9999,ERROR,XX,ZZZ,Maybe,999,999,999999.99,99999
+102,Test User,-5,Unknown,-50000,300,0.01,Test,1900-01-01,0.0,test@test.com,000-0000,Test City,TC,TST,No,0,365,-1000.00,0

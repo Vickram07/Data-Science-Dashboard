@@ -1,0 +1,82 @@
+{
+  "Sales Dashboard - Revenue Trend": {
+    "chart_type": "area",
+    "x_axis": null,
+    "y_axis": null,
+    "color": null,
+    "title": "Revenue Trend Over Time",
+    "theme": "plotly_white",
+    "color_scale": "Blues"
+  },
+  "Customer Segmentation - Scatter": {
+    "chart_type": "scatter",
+    "x_axis": null,
+    "y_axis": null,
+    "color": null,
+    "size": null,
+    "title": "Customer Segmentation Analysis",
+    "theme": "seaborn",
+    "color_scale": "Viridis"
+  },
+  "Product Performance - Bar": {
+    "chart_type": "bar",
+    "x_axis": null,
+    "y_axis": null,
+    "color": null,
+    "title": "Product Performance Comparison",
+    "theme": "plotly_white",
+    "color_scale": "RdYlGn"
+  },
+  "Distribution Analysis - Violin": {
+    "chart_type": "violin",
+    "x_axis": null,
+    "y_axis": null,
+    "color": null,
+    "title": "Distribution Analysis by Category",
+    "theme": "seaborn",
+    "color_scale": "Plasma"
+  },
+  "Correlation Matrix - Heatmap": {
+    "chart_type": "heatmap",
+    "title": "Feature Correlation Matrix",
+    "theme": "plotly_white",
+    "color_scale": "RdBu"
+  },
+  "Category Breakdown - Pie": {
+    "chart_type": "pie",
+    "x_axis": null,
+    "title": "Category Distribution",
+    "theme": "plotly_white"
+  },
+  "Time Series - Line": {
+    "chart_type": "line",
+    "x_axis": null,
+    "y_axis": null,
+    "color": null,
+    "title": "Time Series Analysis",
+    "theme": "plotly_dark",
+    "color_scale": "Turbo"
+  },
+  "Outlier Detection - Box": {
+    "chart_type": "box",
+    "x_axis": null,
+    "y_axis": null,
+    "color": null,
+    "title": "Outlier Detection Analysis",
+    "theme": "seaborn",
+    "color_scale": "Viridis"
+  },
+  "Conversion Funnel": {
+    "chart_type": "funnel",
+    "x_axis": null,
+    "title": "Conversion Funnel Analysis",
+    "theme": "plotly_white"
+  },
+  "Feature Distribution - Histogram": {
+    "chart_type": "histogram",
+    "x_axis": null,
+    "color": null,
+    "title": "Feature Distribution",
+    "theme": "ggplot2"
+  }
+}

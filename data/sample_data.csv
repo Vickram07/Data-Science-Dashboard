@@ -1,0 +1,1201 @@
+id,name,age,city,salary,department,join_date,performance_score,projects_completed,satisfaction_rating
+1,Employee_1,60.0,Seattle,69858.0,Marketing,2020-06-06,8.2,3,3.2
+2,Employee_2,50.0,Chicago,93689.0,Marketing,2015-06-15,9.1,14,4.5
+3,Employee_3,36.0,Boston,89638.0,Marketing,2021-08-27,5.2,23,3.5
+4,Employee_4,64.0,Phoenix,136598.0,Sales,2020-02-23,7.5,24,3.4
+5,Employee_5,29.0,Austin,147386.0,Engineering,2024-06-09,8.4,0,3.5
+6,Employee_6,42.0,Portland,91486.0,HR,2024-09-12,,6,4.5
+7,Employee_7,60.0,New York,65567.0,Engineering,2022-10-08,6.5,24,4.5
+8,Employee_8,40.0,Phoenix,74739.0,Engineering,2015-01-31,8.1,11,3.2
+9,Employee_9,44.0,Portland,102804.0,Engineering,2024-06-08,9.5,9,3.0
+10,Employee_10,32.0,Denver,48754.0,Marketing,2015-01-11,9.0,4,3.5
+11,Employee_11,32.0,New York,72044.0,Finance,2020-07-04,7.9,11,3.7
+12,Employee_12,45.0,San Francisco,112260.0,Marketing,2024-03-27,8.7,17,2.7
+13,Employee_13,57.0,Chicago,111912.0,Marketing,2020-11-13,6.8,9,4.4
+14,Employee_14,61.0,New York,,Engineering,2023-12-06,8.2,5,3.5
+15,Employee_15,45.0,Miami,53894.0,Marketing,2021-11-05,7.3,27,3.0
+16,Employee_16,24.0,Portland,63037.0,Engineering,2021-02-17,5.9,11,2.3
+17,Employee_17,43.0,San Francisco,128986.0,Finance,2016-04-30,8.5,6,2.7
+18,Employee_18,23.0,Miami,126942.0,HR,2018-07-13,7.8,17,4.8
+19,Employee_19,45.0,Denver,96612.0,Engineering,2018-12-18,6.8,1,2.9
+20,Employee_20,51.0,Miami,74725.0,Finance,2023-10-05,9.6,9,2.5
+21,Employee_21,59.0,Austin,50926.0,HR,2021-04-04,5.1,14,3.4
+22,Employee_22,23.0,Austin,149555.0,Sales,2020-04-27,6.6,29,2.9
+23,Employee_23,42.0,Boston,54496.0,Engineering,2024-05-19,5.3,11,2.1
+24,Employee_24,54.0,Phoenix,101447.0,Engineering,2020-05-17,8.8,25,3.0
+25,Employee_25,33.0,Phoenix,146604.0,Sales,2023-09-19,8.5,16,3.6
+26,Employee_26,43.0,San Francisco,74806.0,Sales,2020-01-26,6.7,3,3.7
+27,Employee_27,46.0,Denver,133199.0,Engineering,2019-01-09,8.4,6,3.1
+28,Employee_28,48.0,Seattle,86321.0,Sales,2018-09-28,7.0,29,3.3
+29,Employee_29,63.0,Austin,147031.0,Marketing,2023-10-22,8.8,8,4.9
+30,Employee_30,,San Francisco,110095.0,HR,2023-08-03,7.3,18,3.1
+31,Employee_31,37.0,Seattle,67656.0,HR,2024-02-01,7.1,27,2.8
+32,Employee_32,36.0,Phoenix,100147.0,HR,2022-08-14,9.7,26,2.7
+33,Employee_33,24.0,Boston,136396.0,Marketing,2017-09-17,6.3,22,3.4
+34,Employee_34,58.0,Miami,94666.0,Sales,2024-10-01,5.6,6,4.3
+35,Employee_35,28.0,Austin,127368.0,Finance,2017-04-04,7.9,22,2.6
+36,Employee_36,42.0,San Francisco,83787.0,Sales,2019-01-02,9.8,1,4.1
+37,Employee_37,30.0,New York,107946.0,Engineering,2020-11-23,6.9,5,2.1
+38,Employee_38,60.0,Seattle,66727.0,HR,2021-02-06,5.3,17,3.3
+39,Employee_39,39.0,Miami,140081.0,Sales,2021-02-09,6.7,5,4.3
+40,Employee_40,25.0,Austin,113056.0,Finance,2015-08-14,7.5,12,3.0
+41,Employee_41,46.0,Phoenix,48081.0,Engineering,2017-02-15,5.8,25,3.7
+42,Employee_42,35.0,Denver,79196.0,Marketing,2022-10-08,8.3,18,2.6
+43,Employee_43,30.0,Seattle,81735.0,Marketing,2018-01-17,10.0,29,4.2
+44,Employee_44,47.0,Phoenix,149749.0,Finance,2016-11-18,7.3,1,2.2
+45,Employee_45,23.0,Austin,125102.0,Engineering,2016-06-13,,11,4.6
+46,Employee_46,41.0,Seattle,124578.0,HR,2024-06-04,7.0,14,2.6
+47,Employee_47,49.0,Miami,70498.0,Sales,2017-08-29,5.6,13,4.6
+48,Employee_48,28.0,Austin,121865.0,Engineering,2017-07-24,9.4,5,3.1
+49,Employee_49,29.0,Portland,76656.0,Marketing,2018-11-23,7.1,17,4.2
+50,Employee_50,,San Francisco,112695.0,Finance,2020-11-23,6.9,4,3.0
+51,Employee_51,35.0,Miami,82900.0,Finance,2018-07-18,8.3,17,4.7
+52,Employee_52,38.0,Seattle,129899.0,Sales,2020-06-21,7.2,2,2.4
+53,Employee_53,57.0,Denver,92701.0,Finance,2022-11-18,8.2,2,2.5
+54,Employee_54,61.0,Phoenix,64033.0,Finance,2019-03-07,5.3,21,3.5
+55,Employee_55,25.0,New York,55805.0,Engineering,2016-11-09,9.1,21,2.2
+56,Employee_56,23.0,Phoenix,80851.0,HR,2024-11-05,9.7,9,2.6
+57,Employee_57,27.0,Seattle,71832.0,Sales,2022-12-06,8.2,18,4.8
+58,Employee_58,63.0,Phoenix,108437.0,Engineering,2023-07-01,9.8,2,4.9
+59,Employee_59,25.0,San Francisco,58944.0,HR,2021-09-06,5.8,28,3.1
+60,Employee_60,50.0,Austin,64873.0,Engineering,2015-02-09,7.4,11,4.8
+61,Employee_61,39.0,New York,85372.0,Engineering,2022-05-31,8.0,28,3.6
+62,Employee_62,47.0,Chicago,134464.0,Finance,2024-01-03,7.9,15,2.8
+63,Employee_63,55.0,Seattle,60379.0,HR,2023-04-17,7.0,16,4.1
+64,Employee_64,31.0,Boston,81751.0,Sales,2018-01-10,6.7,6,4.0
+65,Employee_65,57.0,Chicago,145082.0,Sales,2017-04-24,5.6,12,5.0
+66,Employee_66,35.0,Phoenix,134822.0,HR,2019-10-10,7.0,23,2.8
+67,Employee_67,52.0,Seattle,50110.0,Finance,2021-02-26,5.8,1,4.0
+68,Employee_68,36.0,Portland,99341.0,Marketing,2016-03-22,8.7,3,2.2
+69,Employee_69,29.0,Boston,57087.0,Engineering,2024-07-31,6.0,9,2.3
+70,Employee_70,35.0,New York,68762.0,Finance,2023-07-07,5.3,6,2.0
+71,Employee_71,44.0,Denver,127617.0,HR,2018-05-19,7.8,23,5.0
+72,Employee_72,61.0,Portland,145483.0,Engineering,2021-10-27,8.0,16,4.4
+73,Employee_73,42.0,Chicago,54596.0,Sales,2018-09-12,9.4,19,4.4
+74,Employee_74,37.0,Austin,148555.0,Marketing,2022-09-09,7.9,5,3.5
+75,Employee_75,39.0,San Francisco,63313.0,Sales,2015-08-15,6.7,18,2.9
+76,Employee_76,45.0,Denver,111549.0,HR,2015-02-17,9.0,4,2.5
+77,Employee_77,47.0,Portland,68705.0,Engineering,2023-06-17,7.7,9,2.9
+78,Employee_78,46.0,Austin,112364.0,HR,2023-02-07,5.4,8,3.1
+79,Employee_79,62.0,Austin,118445.0,Engineering,2019-01-02,7.8,26,4.3
+80,Employee_80,50.0,Seattle,148892.0,Finance,2020-01-05,9.5,12,3.6
+81,Employee_81,36.0,Portland,123645.0,Marketing,2015-07-06,7.0,18,2.2
+82,Employee_82,22.0,New York,47023.0,Finance,2021-07-20,6.5,20,2.1
+83,Employee_83,46.0,Phoenix,104796.0,Finance,2021-03-21,5.7,23,2.3
+84,Employee_84,28.0,Boston,125073.0,HR,2022-11-17,5.8,5,3.2
+85,Employee_85,30.0,Boston,137197.0,Marketing,2021-12-10,7.2,3,4.8
+86,Employee_86,45.0,Chicago,109429.0,Engineering,2020-04-16,8.0,23,3.9
+87,Employee_87,22.0,Chicago,149195.0,Engineering,2023-01-03,5.4,26,4.4
+88,Employee_88,29.0,Boston,106627.0,Sales,2017-04-28,9.7,2,3.4
+89,Employee_89,45.0,New York,78848.0,Engineering,2020-07-25,8.8,2,3.1
+90,Employee_90,32.0,San Francisco,82804.0,HR,2018-06-06,7.9,3,2.3
+91,Employee_91,38.0,Miami,60379.0,Finance,2018-11-14,9.1,24,4.6
+92,Employee_92,29.0,Phoenix,104664.0,Finance,2017-09-05,5.4,4,4.3
+93,Employee_93,56.0,San Francisco,72766.0,Finance,2019-06-01,7.4,7,2.5
+94,Employee_94,56.0,Seattle,,Marketing,2017-10-13,8.2,15,3.5
+95,Employee_95,54.0,Miami,81060.0,Engineering,2021-02-13,9.1,21,3.5
+96,Employee_96,26.0,Miami,139733.0,HR,2020-02-25,8.9,2,3.9
+97,Employee_97,63.0,Portland,114122.0,Marketing,2015-09-27,6.4,23,4.8
+98,Employee_98,60.0,New York,,Sales,2019-06-19,9.7,11,3.7
+99,Employee_99,62.0,New York,93868.0,HR,2015-11-06,,24,3.6
+100,Employee_100,49.0,Miami,68225.0,HR,2023-10-09,9.4,7,2.2
+101,Employee_101,28.0,Portland,140286.0,HR,2020-08-05,9.9,12,2.2
+102,Employee_102,30.0,Phoenix,51643.0,Finance,2019-04-24,5.9,3,2.6
+103,Employee_103,29.0,Miami,138059.0,HR,2017-12-31,8.6,13,
+104,Employee_104,33.0,Denver,81727.0,Engineering,2022-12-02,5.2,13,4.2
+105,Employee_105,55.0,Chicago,56005.0,HR,2019-08-23,7.0,12,4.2
+106,Employee_106,54.0,Chicago,110697.0,Finance,2023-12-03,7.6,26,2.4
+107,Employee_107,44.0,San Francisco,61029.0,HR,2021-12-08,7.9,5,4.5
+108,Employee_108,45.0,Seattle,59226.0,Sales,2023-12-07,9.7,16,2.5
+109,Employee_109,58.0,Chicago,108646.0,Sales,2018-12-16,8.4,3,2.9
+110,Employee_110,56.0,Austin,105603.0,Finance,2020-12-07,7.4,7,2.7
+111,Employee_111,61.0,San Francisco,73731.0,Engineering,2015-08-08,9.0,16,3.1
+112,Employee_112,43.0,Chicago,113926.0,Engineering,2015-02-22,9.8,2,2.8
+113,Employee_113,48.0,Seattle,50997.0,Marketing,2019-10-24,5.1,16,3.5
+114,Employee_114,56.0,New York,100506.0,Finance,2019-01-14,9.9,8,3.2
+115,Employee_115,22.0,New York,123229.0,HR,2024-07-15,5.4,1,5.0
+116,Employee_116,56.0,Phoenix,94815.0,Finance,2019-07-25,,24,2.2
+117,Employee_117,58.0,Miami,87092.0,Marketing,2018-06-14,6.4,12,2.4
+118,Employee_118,35.0,Denver,,Finance,2022-09-06,5.7,19,2.2
+119,Employee_119,24.0,New York,111077.0,Finance,2022-08-17,,1,3.9
+120,Employee_120,22.0,Portland,66817.0,Marketing,2016-12-20,8.2,19,2.2
+121,Employee_121,26.0,Chicago,82861.0,Engineering,2016-02-10,6.9,27,4.5
+122,Employee_122,47.0,Portland,58428.0,HR,2022-04-09,5.3,10,3.5
+123,Employee_123,35.0,Seattle,88934.0,Marketing,2023-05-27,8.0,26,3.6
+124,Employee_124,60.0,New York,55258.0,Sales,2021-10-05,9.5,25,3.7
+125,Employee_125,48.0,Denver,102775.0,Engineering,2022-07-22,6.9,21,2.5
+126,Employee_126,30.0,Seattle,126580.0,Sales,2021-04-13,6.1,14,2.6
+127,Employee_127,36.0,Austin,139947.0,Engineering,2015-03-13,7.2,10,3.0
+128,Employee_128,36.0,Austin,50469.0,HR,2020-01-28,5.2,22,3.8
+129,Employee_129,47.0,Portland,73854.0,HR,2021-02-10,9.1,2,2.6
+130,Employee_130,63.0,Miami,51256.0,Finance,2020-08-15,9.1,2,2.3
+131,Employee_131,34.0,San Francisco,121256.0,Sales,2018-05-14,7.9,27,4.9
+132,Employee_132,53.0,Miami,78937.0,Engineering,2019-04-17,6.8,25,2.1
+133,Employee_133,60.0,Phoenix,144134.0,HR,2023-02-01,9.0,11,4.4
+134,Employee_134,53.0,Miami,46651.0,Marketing,2016-01-22,7.8,23,4.4
+135,Employee_135,25.0,Phoenix,95288.0,HR,2019-11-27,9.1,4,2.9
+136,Employee_136,51.0,Phoenix,129730.0,Marketing,2016-11-29,8.2,19,2.4
+137,Employee_137,58.0,Denver,70051.0,Engineering,2023-08-14,8.9,6,2.4
+138,Employee_138,44.0,New York,72386.0,HR,2018-04-15,8.0,6,4.1
+139,Employee_139,60.0,Denver,120054.0,HR,2017-04-06,7.1,12,3.9
+140,Employee_140,36.0,Phoenix,61184.0,Engineering,2019-12-28,,8,4.3
+141,Employee_141,64.0,Seattle,78787.0,HR,2015-12-15,7.7,24,4.8
+142,Employee_142,50.0,Austin,66621.0,Marketing,2018-07-02,8.0,20,4.1
+143,Employee_143,57.0,Phoenix,120564.0,HR,2015-11-04,6.1,12,2.5
+144,Employee_144,34.0,Denver,122984.0,Sales,2024-05-09,8.1,11,2.7
+145,Employee_145,,Seattle,104792.0,Finance,2018-02-24,7.9,12,4.5
+146,Employee_146,28.0,Denver,90253.0,Marketing,2020-05-14,5.9,23,2.6
+147,Employee_147,43.0,Miami,79051.0,Sales,2021-05-23,5.3,9,2.2
+148,Employee_148,49.0,Chicago,94811.0,Engineering,2017-02-04,8.0,0,4.1
+149,Employee_149,23.0,Portland,75447.0,Marketing,2016-12-25,8.8,24,3.2
+150,Employee_150,63.0,San Francisco,128930.0,Finance,2022-09-10,7.6,7,
+151,Employee_151,27.0,Denver,145037.0,Finance,2019-06-08,6.1,21,4.0
+152,Employee_152,49.0,San Francisco,75254.0,Engineering,2024-09-28,8.3,15,2.3
+153,Employee_153,49.0,Boston,129045.0,Engineering,2016-01-18,5.4,12,4.8
+154,Employee_154,41.0,Denver,102418.0,Marketing,2024-07-09,7.2,2,2.8
+155,Employee_155,51.0,Chicago,59472.0,HR,2021-09-01,5.8,2,3.0
+156,Employee_156,32.0,San Francisco,,Engineering,2016-06-08,5.9,23,3.2
+157,Employee_157,49.0,Phoenix,140804.0,HR,2024-12-07,6.0,4,2.2
+158,Employee_158,46.0,Denver,53329.0,Sales,2022-05-10,6.9,25,3.5
+159,Employee_159,60.0,New York,79865.0,Finance,2023-03-05,5.3,10,2.4
+160,Employee_160,54.0,Portland,91850.0,HR,2015-10-03,7.0,29,3.2
+161,Employee_161,22.0,Chicago,99220.0,Finance,2021-12-22,7.6,6,3.1
+162,Employee_162,,San Francisco,138808.0,HR,2022-07-27,7.4,20,4.3
+163,Employee_163,34.0,Chicago,51397.0,Sales,2015-12-03,6.9,23,4.4
+164,Employee_164,62.0,Seattle,142909.0,Engineering,2020-05-27,9.2,9,2.5
+165,Employee_165,24.0,Portland,80525.0,Sales,2023-02-27,5.7,9,3.1
+166,Employee_166,60.0,Phoenix,98072.0,Engineering,2016-04-25,7.5,19,3.1
+167,Employee_167,27.0,Denver,135106.0,Engineering,2017-06-29,5.3,1,2.5
+168,Employee_168,29.0,Denver,128820.0,Finance,2020-06-19,5.4,2,4.4
+169,Employee_169,48.0,Denver,129530.0,Sales,2024-02-27,7.9,7,4.1
+170,Employee_170,30.0,Portland,68284.0,HR,2023-07-27,7.8,10,2.6
+171,Employee_171,58.0,New York,106330.0,Sales,2018-09-13,9.4,12,3.1
+172,Employee_172,54.0,Boston,128369.0,Finance,2020-07-26,7.8,6,2.3
+173,Employee_173,63.0,Austin,70122.0,Engineering,2019-10-21,9.8,12,3.9
+174,Employee_174,45.0,Miami,115553.0,Finance,2015-04-19,5.2,1,2.4
+175,Employee_175,36.0,San Francisco,126906.0,Marketing,2024-03-04,5.5,5,5.0
+176,Employee_176,53.0,New York,139788.0,Marketing,2015-11-24,5.2,8,4.3
+177,Employee_177,53.0,Phoenix,107812.0,HR,2019-12-05,5.9,19,3.2
+178,Employee_178,45.0,San Francisco,52999.0,Finance,2015-11-11,7.7,24,3.7
+179,Employee_179,62.0,Denver,67436.0,HR,2024-09-15,8.2,1,4.7
+180,Employee_180,33.0,Chicago,87963.0,HR,2018-02-08,5.2,17,3.7
+181,Employee_181,60.0,Phoenix,47096.0,Marketing,2022-07-09,9.7,15,2.5
+182,Employee_182,23.0,San Francisco,70279.0,HR,2017-02-19,9.2,24,3.1
+183,Employee_183,24.0,Denver,71201.0,Marketing,2024-01-14,6.5,11,4.5
+184,Employee_184,58.0,San Francisco,64715.0,Engineering,2019-03-01,5.4,6,3.9
+185,Employee_185,38.0,Chicago,74309.0,Finance,2015-06-05,5.8,6,4.0
+186,Employee_186,23.0,Denver,60078.0,HR,2019-02-05,5.6,16,4.6
+187,Employee_187,23.0,Boston,101614.0,Marketing,2019-09-21,5.6,12,4.7
+188,Employee_188,49.0,New York,50105.0,Sales,2024-02-26,7.6,10,4.8
+189,Employee_189,44.0,Seattle,139848.0,HR,2017-06-05,6.2,5,2.3
+190,Employee_190,58.0,Miami,47839.0,Engineering,2023-06-01,6.8,28,3.6
+191,Employee_191,53.0,Portland,113920.0,Engineering,2022-09-06,9.9,22,4.2
+192,Employee_192,54.0,Miami,88619.0,Sales,2016-12-22,8.4,26,4.3
+193,Employee_193,22.0,Phoenix,87821.0,Marketing,2024-10-22,9.7,13,3.8
+194,Employee_194,40.0,Miami,58493.0,HR,2017-07-01,5.7,5,2.5
+195,Employee_195,23.0,Denver,62069.0,Marketing,2024-03-11,6.9,5,4.4
+196,Employee_196,47.0,Boston,52531.0,Engineering,2017-05-20,7.8,1,4.2
+197,Employee_197,53.0,Seattle,82051.0,Marketing,2015-01-13,5.4,21,2.3
+198,Employee_198,27.0,New York,52736.0,Engineering,2022-04-09,5.0,19,3.4
+199,Employee_199,53.0,New York,52710.0,Marketing,2016-05-12,8.4,24,2.5
+200,Employee_200,25.0,Chicago,112155.0,Sales,2019-10-23,8.2,14,3.0
+201,Employee_201,32.0,Portland,58975.0,Finance,2021-04-04,7.1,27,2.1
+202,Employee_202,38.0,San Francisco,107424.0,Sales,2018-01-22,7.4,16,3.2
+203,Employee_203,59.0,Boston,90603.0,Sales,2024-05-02,7.1,28,3.6
+204,Employee_204,45.0,San Francisco,68252.0,Finance,2022-09-29,5.1,7,3.9
+205,Employee_205,26.0,Seattle,125797.0,Finance,2018-04-09,6.7,4,4.0
+206,Employee_206,55.0,Miami,46431.0,HR,2020-06-27,5.9,16,4.5
+207,Employee_207,27.0,New York,119603.0,HR,2022-04-07,5.5,19,2.6
+208,Employee_208,43.0,Seattle,82481.0,Sales,2022-06-01,9.8,0,2.4
+209,Employee_209,,Miami,137573.0,Sales,2019-07-06,8.0,21,4.6
+210,Employee_210,37.0,New York,54557.0,Engineering,2019-05-10,8.6,17,2.5
+211,Employee_211,54.0,Miami,119971.0,Engineering,2022-12-06,6.6,14,4.9
+212,Employee_212,30.0,Portland,148302.0,HR,2023-03-03,7.0,4,4.5
+213,Employee_213,27.0,Boston,45162.0,HR,2019-01-30,6.2,6,3.5
+214,Employee_214,37.0,Phoenix,79742.0,Engineering,2022-04-29,5.5,17,4.9
+215,Employee_215,50.0,Seattle,64675.0,Engineering,2015-05-23,5.9,5,2.3
+216,Employee_216,24.0,Seattle,118997.0,Marketing,2018-05-09,9.0,21,2.9
+217,Employee_217,41.0,Austin,62015.0,Marketing,2023-11-26,8.4,20,3.9
+218,Employee_218,57.0,Denver,95057.0,Engineering,2022-07-24,7.7,4,3.1
+219,Employee_219,40.0,Portland,77591.0,Marketing,2024-05-28,7.4,29,4.8
+220,Employee_220,47.0,Portland,138583.0,Finance,2021-12-01,9.6,18,2.2
+221,Employee_221,24.0,San Francisco,145318.0,HR,2016-07-18,5.4,9,3.6
+222,Employee_222,40.0,Miami,54833.0,HR,2021-11-23,6.4,14,3.8
+223,Employee_223,41.0,Denver,52896.0,Engineering,2021-08-28,6.7,9,4.0
+224,Employee_224,53.0,Boston,77972.0,Sales,2019-09-12,8.9,26,2.8
+225,Employee_225,28.0,Boston,94733.0,Engineering,2023-02-21,10.0,15,3.1
+226,Employee_226,62.0,Portland,86800.0,Marketing,2016-02-21,6.2,11,4.5
+227,Employee_227,54.0,Boston,141044.0,Sales,2020-01-23,9.4,17,2.6
+228,Employee_228,61.0,Austin,50347.0,Marketing,2021-06-13,9.2,22,4.5
+229,Employee_229,60.0,Seattle,104063.0,Finance,2022-05-20,6.1,0,3.7
+230,Employee_230,39.0,Chicago,140850.0,Marketing,2019-09-14,7.0,15,4.3
+231,Employee_231,61.0,Phoenix,47643.0,Finance,2018-10-22,7.0,21,4.1
+232,Employee_232,22.0,San Francisco,85785.0,Finance,2023-05-31,9.9,5,2.6
+233,Employee_233,32.0,Miami,63681.0,Marketing,2017-12-03,5.9,2,3.7
+234,Employee_234,49.0,Phoenix,95026.0,Marketing,2022-08-18,9.0,1,4.6
+235,Employee_235,46.0,Miami,148864.0,Finance,2020-02-10,6.7,27,3.3
+236,Employee_236,44.0,New York,60892.0,Sales,2018-01-26,8.7,1,4.9
+237,Employee_237,52.0,Phoenix,92299.0,Finance,2018-07-12,7.1,29,3.4
+238,Employee_238,51.0,Chicago,62073.0,HR,2019-12-12,7.9,12,2.4
+239,Employee_239,63.0,Portland,147304.0,Finance,2020-12-27,9.2,8,3.2
+240,Employee_240,56.0,Austin,75682.0,Sales,2019-02-13,9.0,15,4.9
+241,Employee_241,28.0,Seattle,142798.0,HR,2024-01-22,9.3,26,3.0
+242,Employee_242,37.0,Seattle,141894.0,Engineering,2023-04-10,5.3,4,4.6
+243,Employee_243,47.0,Austin,59289.0,Engineering,2017-10-13,8.5,22,4.6
+244,Employee_244,23.0,Denver,52927.0,Sales,2017-08-10,5.7,27,3.1
+245,Employee_245,22.0,New York,93330.0,Finance,2023-01-30,7.1,20,2.2
+246,Employee_246,33.0,Miami,111707.0,Marketing,2015-03-13,7.7,6,
+247,Employee_247,26.0,Chicago,122454.0,Sales,2019-08-18,7.0,12,2.9
+248,Employee_248,58.0,Boston,149646.0,HR,2023-12-06,7.6,19,4.3
+249,Employee_249,53.0,Phoenix,110428.0,HR,2018-07-15,10.0,23,3.3
+250,Employee_250,30.0,New York,95601.0,Engineering,2018-09-06,5.7,28,3.5
+251,Employee_251,62.0,Phoenix,122465.0,HR,2020-11-24,8.4,26,4.3
+252,Employee_252,56.0,Chicago,47539.0,Sales,2024-01-17,7.0,29,3.1
+253,Employee_253,40.0,San Francisco,147263.0,HR,2023-07-11,5.7,25,3.3
+254,Employee_254,37.0,San Francisco,67669.0,Sales,2017-06-01,5.8,12,3.1
+255,Employee_255,24.0,New York,115968.0,Marketing,2015-05-19,9.7,26,3.1
+256,Employee_256,41.0,Portland,65644.0,Engineering,2022-04-16,9.4,25,3.6
+257,Employee_257,45.0,Chicago,63745.0,HR,2022-12-20,9.5,6,4.4
+258,Employee_258,54.0,Chicago,73228.0,Sales,2021-05-09,10.0,9,3.1
+259,Employee_259,45.0,Austin,79521.0,Finance,2019-02-13,6.0,14,3.6
+260,Employee_260,32.0,Portland,142239.0,Engineering,2021-09-29,6.8,20,4.0
+261,Employee_261,29.0,Miami,71928.0,Marketing,2021-12-28,8.3,26,2.8
+262,Employee_262,57.0,Miami,63322.0,Sales,2017-01-02,7.4,5,2.8
+263,Employee_263,59.0,Boston,102714.0,Marketing,2019-10-15,7.1,4,4.8
+264,Employee_264,61.0,Seattle,132896.0,Marketing,2016-02-28,6.8,22,4.2
+265,Employee_265,41.0,San Francisco,107292.0,HR,2024-07-10,8.0,27,3.7
+266,Employee_266,56.0,Miami,74055.0,HR,2019-05-11,7.9,1,3.9
+267,Employee_267,46.0,Portland,87891.0,Sales,2016-01-25,5.8,20,2.1
+268,Employee_268,56.0,Chicago,126912.0,Finance,2015-12-08,7.4,14,3.9
+269,Employee_269,46.0,Miami,51588.0,Sales,2017-08-03,7.8,25,3.5
+270,Employee_270,50.0,Chicago,135536.0,Finance,2016-09-05,,15,3.6
+271,Employee_271,39.0,Miami,51304.0,Marketing,2016-05-07,6.1,18,3.1
+272,Employee_272,39.0,San Francisco,52345.0,Engineering,2015-07-11,,8,2.2
+273,Employee_273,23.0,Phoenix,74300.0,Sales,2016-05-13,5.1,28,2.6
+274,Employee_274,56.0,Miami,69259.0,Sales,2017-04-01,6.8,21,4.9
+275,Employee_275,37.0,Portland,136006.0,Finance,2019-10-02,8.9,28,3.2
+276,Employee_276,62.0,Miami,,Marketing,2018-06-10,7.8,25,3.4
+277,Employee_277,57.0,Seattle,60352.0,Marketing,2020-05-22,6.3,18,2.2
+278,Employee_278,54.0,San Francisco,78365.0,Finance,2015-08-15,8.5,6,2.1
+279,Employee_279,25.0,Portland,64446.0,Marketing,2018-10-26,7.8,3,4.2
+280,Employee_280,54.0,Austin,47336.0,HR,2020-12-26,9.0,29,3.6
+281,Employee_281,35.0,Portland,107032.0,Engineering,2022-12-13,8.7,2,3.5
+282,Employee_282,42.0,Seattle,120415.0,Sales,2017-03-27,8.1,23,2.7
+283,Employee_283,,Phoenix,142852.0,Engineering,2023-10-26,7.4,28,4.2
+284,Employee_284,29.0,San Francisco,143876.0,Sales,2023-09-22,5.7,19,2.5
+285,Employee_285,28.0,Austin,52521.0,HR,2019-01-13,6.3,10,2.6
+286,Employee_286,24.0,Seattle,116707.0,Marketing,2017-12-22,7.1,0,3.4
+287,Employee_287,38.0,Seattle,68481.0,Finance,2015-04-14,8.0,5,2.9
+288,Employee_288,54.0,New York,63474.0,HR,2020-02-18,7.6,25,2.7
+289,Employee_289,33.0,San Francisco,91760.0,Engineering,2017-05-20,6.4,10,3.9
+290,Employee_290,43.0,Portland,100718.0,Finance,2016-10-29,5.0,26,4.0
+291,Employee_291,43.0,Chicago,89629.0,Marketing,2020-08-04,7.5,0,4.5
+292,Employee_292,51.0,Phoenix,90232.0,HR,2015-09-30,6.4,20,3.3
+293,Employee_293,59.0,Chicago,131544.0,Finance,2017-10-26,8.7,6,2.2
+294,Employee_294,59.0,Portland,112169.0,HR,2023-10-24,5.1,5,2.8
+295,Employee_295,29.0,Portland,95669.0,HR,2021-02-09,7.9,13,4.9
+296,Employee_296,48.0,San Francisco,123021.0,Marketing,2017-11-17,9.7,1,3.8
+297,Employee_297,48.0,Portland,114184.0,Sales,2019-04-23,5.9,26,4.1
+298,Employee_298,55.0,New York,92945.0,Finance,2023-09-26,7.4,3,2.0
+299,Employee_299,42.0,Austin,58140.0,Marketing,2015-10-20,5.5,10,3.6
+300,Employee_300,51.0,Portland,128457.0,HR,2024-06-04,8.1,14,2.1
+301,Employee_301,54.0,Chicago,59357.0,Marketing,2024-01-29,7.8,17,3.7
+302,Employee_302,49.0,Portland,113673.0,Sales,2024-01-03,7.0,26,4.8
+303,Employee_303,54.0,New York,110633.0,Finance,2021-02-02,7.6,0,4.9
+304,Employee_304,26.0,Miami,,Sales,2024-03-24,9.5,2,3.6
+305,Employee_305,40.0,Miami,141111.0,Engineering,2020-10-06,6.0,2,3.4
+306,Employee_306,25.0,Seattle,123258.0,Finance,2018-07-16,5.1,27,4.8
+307,Employee_307,56.0,Phoenix,57924.0,Sales,2015-11-04,9.3,6,4.0
+308,Employee_308,38.0,Boston,114286.0,HR,2024-12-20,7.9,0,2.2
+309,Employee_309,49.0,Austin,138269.0,Finance,2024-03-13,9.5,24,3.4
+310,Employee_310,51.0,Denver,119071.0,Finance,2017-09-03,8.0,10,2.7
+311,Employee_311,50.0,Seattle,102326.0,Marketing,2023-09-12,9.1,5,3.4
+312,Employee_312,27.0,Phoenix,135023.0,HR,2018-06-05,7.1,19,3.4
+313,Employee_313,56.0,Miami,75651.0,Engineering,2018-06-24,8.7,2,3.7
+314,Employee_314,62.0,Chicago,115202.0,Sales,2022-07-10,9.6,18,3.1
+315,Employee_315,58.0,Denver,93777.0,Marketing,2019-02-26,7.9,1,2.5
+316,Employee_316,45.0,Phoenix,61994.0,Sales,2020-10-31,5.9,17,3.5
+317,Employee_317,50.0,Phoenix,112263.0,Engineering,2018-04-24,6.3,29,4.5
+318,Employee_318,52.0,Seattle,104634.0,Engineering,2021-04-18,6.0,11,4.0
+319,Employee_319,56.0,Denver,145158.0,Finance,2018-10-10,6.2,28,3.0
+320,Employee_320,54.0,San Francisco,55800.0,Engineering,2019-11-09,6.5,9,4.8
+321,Employee_321,42.0,Boston,82823.0,Sales,2019-09-16,7.8,4,4.7
+322,Employee_322,53.0,San Francisco,108878.0,HR,2020-08-04,7.9,8,2.6
+323,Employee_323,44.0,Denver,63708.0,HR,2017-03-06,7.1,1,2.1
+324,Employee_324,54.0,San Francisco,57819.0,Finance,2017-06-15,8.1,1,4.2
+325,Employee_325,24.0,New York,119905.0,Sales,2020-05-15,5.4,27,4.5
+326,Employee_326,39.0,Miami,108870.0,Sales,2015-07-29,5.4,5,4.9
+327,Employee_327,46.0,New York,54283.0,Engineering,2022-11-03,5.9,28,4.7
+328,Employee_328,63.0,Portland,75573.0,Sales,2022-04-10,7.6,9,3.8
+329,Employee_329,52.0,San Francisco,123707.0,Marketing,2021-10-30,6.1,17,3.6
+330,Employee_330,24.0,Portland,75933.0,Engineering,2021-11-12,6.4,11,2.1
+331,Employee_331,61.0,Chicago,50774.0,Marketing,2017-08-25,7.0,3,2.7
+332,Employee_332,45.0,Austin,117055.0,Finance,2016-04-16,9.1,21,3.4
+333,Employee_333,53.0,Chicago,55983.0,HR,2021-08-14,5.1,20,3.9
+334,Employee_334,43.0,Denver,141468.0,Finance,2023-01-26,8.2,16,3.7
+335,Employee_335,44.0,Phoenix,141334.0,HR,2024-10-03,8.3,14,4.2
+336,Employee_336,23.0,Miami,63133.0,Finance,2017-07-11,9.0,5,2.8
+337,Employee_337,48.0,San Francisco,59939.0,Sales,2015-05-17,9.7,15,3.7
+338,Employee_338,63.0,Seattle,45781.0,Marketing,2016-01-02,5.1,16,2.3
+339,Employee_339,23.0,Austin,101700.0,HR,2023-02-07,5.8,2,3.2
+340,Employee_340,47.0,Boston,72624.0,Engineering,2015-07-03,9.4,9,4.3
+341,Employee_341,38.0,Boston,51823.0,Marketing,2024-03-12,7.3,4,4.1
+342,Employee_342,61.0,Boston,63489.0,Engineering,2021-11-24,7.8,13,5.0
+343,Employee_343,54.0,San Francisco,84961.0,Marketing,2018-10-30,8.3,25,2.8
+344,Employee_344,30.0,Boston,74118.0,Marketing,2022-05-25,8.4,28,3.5
+345,Employee_345,64.0,New York,145417.0,Finance,2022-08-28,9.7,20,3.0
+346,Employee_346,60.0,Austin,,HR,2016-06-20,10.0,12,3.3
+347,Employee_347,50.0,New York,67263.0,HR,2024-10-22,8.6,25,4.6
+348,Employee_348,63.0,Phoenix,58565.0,Marketing,2022-10-20,6.4,5,4.1
+349,Employee_349,47.0,Austin,65354.0,Sales,2019-05-22,9.4,11,4.6
+350,Employee_350,56.0,New York,87951.0,Sales,2018-06-27,5.2,25,2.6
+351,Employee_351,46.0,Austin,136179.0,Engineering,2023-02-15,6.2,7,4.6
+352,Employee_352,45.0,Phoenix,68648.0,Engineering,2022-01-01,9.5,4,2.2
+353,Employee_353,34.0,Portland,95729.0,Finance,2022-05-01,6.3,29,4.7
+354,Employee_354,28.0,San Francisco,86971.0,Marketing,2023-05-08,6.1,14,3.0
+355,Employee_355,57.0,San Francisco,63658.0,Engineering,2018-01-01,5.7,26,2.9
+356,Employee_356,41.0,Boston,,Engineering,2018-07-29,9.3,15,3.5
+357,Employee_357,22.0,Chicago,109166.0,Marketing,2017-07-04,7.5,0,4.8
+358,Employee_358,29.0,Boston,93563.0,Finance,2024-05-24,8.4,15,2.1
+359,Employee_359,37.0,Denver,71390.0,Engineering,2023-06-09,6.2,4,3.1
+360,Employee_360,35.0,New York,133664.0,Finance,2023-12-27,8.8,2,4.6
+361,Employee_361,33.0,Austin,96578.0,HR,2015-06-01,8.8,19,3.2
+362,Employee_362,44.0,Chicago,124025.0,Finance,2017-10-25,6.6,14,2.6
+363,Employee_363,36.0,Phoenix,148850.0,Sales,2018-05-03,7.1,12,3.3
+364,Employee_364,49.0,Denver,77658.0,Sales,2020-05-31,6.0,23,3.2
+365,Employee_365,55.0,Phoenix,51852.0,Finance,2024-03-08,9.9,15,4.7
+366,Employee_366,23.0,San Francisco,139986.0,Sales,2021-11-16,8.2,22,4.3
+367,Employee_367,53.0,San Francisco,47551.0,HR,2023-09-20,9.7,10,3.5
+368,Employee_368,44.0,Boston,116947.0,Marketing,2015-09-28,6.5,20,5.0
+369,Employee_369,43.0,New York,106001.0,Sales,2018-04-01,8.9,1,3.4
+370,Employee_370,46.0,Chicago,94159.0,Sales,2016-04-04,8.8,21,
+371,Employee_371,43.0,Miami,96707.0,Finance,2015-04-15,8.5,26,2.8
+372,Employee_372,43.0,Denver,78243.0,HR,2024-12-06,9.8,5,3.3
+373,Employee_373,63.0,Denver,66800.0,Marketing,2024-03-07,7.0,25,2.5
+374,Employee_374,27.0,Boston,120939.0,Finance,2019-09-07,5.7,25,4.8
+375,Employee_375,36.0,San Francisco,102828.0,Finance,2021-01-18,8.4,29,4.3
+376,Employee_376,64.0,Boston,52239.0,HR,2021-07-26,8.6,26,2.8
+377,Employee_377,58.0,Austin,51710.0,Marketing,2016-03-09,7.9,5,3.8
+378,Employee_378,54.0,Chicago,66384.0,HR,2022-12-09,6.0,13,4.2
+379,Employee_379,29.0,New York,66038.0,Marketing,2015-05-20,7.5,24,4.8
+380,Employee_380,26.0,Portland,85846.0,HR,2019-02-03,6.6,10,4.6
+381,Employee_381,60.0,Seattle,132983.0,Finance,2023-10-09,7.1,7,3.5
+382,Employee_382,25.0,Seattle,112821.0,Finance,2015-03-28,8.2,7,4.3
+383,Employee_383,27.0,Boston,82991.0,Engineering,2019-09-08,8.7,0,3.7
+384,Employee_384,53.0,Austin,124057.0,Sales,2021-02-08,6.2,20,3.7
+385,Employee_385,51.0,Chicago,51971.0,HR,2021-08-12,7.0,6,2.3
+386,Employee_386,56.0,Miami,74139.0,Engineering,2015-05-09,6.3,5,2.4
+387,Employee_387,61.0,Seattle,130445.0,Sales,2018-06-23,6.0,20,3.6
+388,Employee_388,37.0,Chicago,122067.0,HR,2019-05-21,8.9,7,2.8
+389,Employee_389,34.0,New York,125257.0,Marketing,2016-10-31,9.5,18,2.1
+390,Employee_390,63.0,Phoenix,129742.0,Sales,2024-06-11,6.9,21,4.2
+391,Employee_391,51.0,Austin,82711.0,Finance,2015-05-29,8.8,20,2.1
+392,Employee_392,40.0,San Francisco,51530.0,Engineering,2017-09-11,9.5,23,3.8
+393,Employee_393,38.0,Chicago,56116.0,Sales,2017-05-01,9.2,19,3.6
+394,Employee_394,40.0,New York,110794.0,Sales,2018-12-27,5.9,7,4.9
+395,Employee_395,49.0,Miami,45282.0,Finance,2016-09-19,9.8,25,3.5
+396,Employee_396,47.0,Portland,124473.0,HR,2019-02-01,6.9,13,2.2
+397,Employee_397,58.0,San Francisco,46898.0,Marketing,2021-10-29,6.7,17,3.7
+398,Employee_398,47.0,Portland,49135.0,Finance,2020-08-06,5.3,24,4.5
+399,Employee_399,44.0,Miami,51629.0,Marketing,2024-09-22,7.4,28,5.0
+400,Employee_400,30.0,New York,130120.0,HR,2017-06-02,5.5,15,3.3
+401,Employee_401,33.0,Seattle,134087.0,Sales,2021-05-30,6.2,8,3.0
+402,Employee_402,22.0,Portland,110031.0,Marketing,2019-11-24,6.6,14,4.7
+403,Employee_403,22.0,San Francisco,78380.0,Engineering,2023-10-20,9.0,29,2.6
+404,Employee_404,55.0,Boston,62071.0,Engineering,2015-09-07,9.4,25,3.8
+405,Employee_405,53.0,Denver,65074.0,Finance,2023-01-04,6.5,9,3.2
+406,Employee_406,46.0,Chicago,135724.0,HR,2017-08-05,9.3,28,2.1
+407,Employee_407,61.0,Seattle,112843.0,Finance,2017-09-01,9.3,21,3.0
+408,Employee_408,22.0,Portland,84901.0,Finance,2018-08-18,8.8,15,2.8
+409,Employee_409,37.0,Phoenix,56205.0,Finance,2023-06-24,5.7,3,4.1
+410,Employee_410,60.0,Chicago,100661.0,Engineering,2022-10-07,8.5,19,4.8
+411,Employee_411,26.0,Boston,50906.0,Engineering,2017-09-10,9.7,12,2.8
+412,Employee_412,43.0,Miami,47591.0,Finance,2017-06-07,8.4,21,4.4
+413,Employee_413,50.0,Denver,107987.0,Engineering,2023-01-16,6.7,4,2.2
+414,Employee_414,24.0,New York,,HR,2020-10-18,7.5,21,3.6
+415,Employee_415,33.0,Boston,125685.0,Finance,2022-04-26,8.2,6,2.2
+416,Employee_416,47.0,Boston,99400.0,Engineering,2017-05-24,7.6,22,4.8
+417,Employee_417,37.0,Miami,70150.0,Marketing,2023-09-19,5.6,8,4.3
+418,Employee_418,58.0,Austin,76852.0,Finance,2024-05-28,6.6,7,4.0
+419,Employee_419,43.0,Miami,87870.0,Finance,2018-08-19,9.0,28,4.5
+420,Employee_420,50.0,Austin,97756.0,HR,2016-04-15,9.3,15,3.9
+421,Employee_421,35.0,Austin,101481.0,Sales,2020-06-10,5.7,5,4.9
+422,Employee_422,49.0,Seattle,46283.0,Sales,2015-04-01,9.8,27,4.1
+423,Employee_423,26.0,Seattle,78691.0,HR,2016-06-13,6.6,15,4.8
+424,Employee_424,51.0,San Francisco,46125.0,HR,2016-10-22,8.3,5,3.6
+425,Employee_425,26.0,Portland,112065.0,HR,2017-01-08,8.8,13,2.4
+426,Employee_426,33.0,Portland,71170.0,Sales,2022-08-05,9.1,20,3.6
+427,Employee_427,37.0,New York,53438.0,HR,2017-05-21,9.7,0,2.4
+428,Employee_428,47.0,Portland,65095.0,Engineering,2019-08-14,6.6,24,3.8
+429,Employee_429,47.0,Seattle,61154.0,Finance,2015-07-11,9.3,8,
+430,Employee_430,42.0,San Francisco,53004.0,Finance,2020-06-09,5.7,24,3.9
+431,Employee_431,60.0,San Francisco,54752.0,Marketing,2024-12-02,8.5,26,2.0
+432,Employee_432,57.0,Austin,100426.0,Marketing,2024-01-27,8.7,23,2.6
+433,Employee_433,54.0,Miami,71819.0,Finance,2020-12-25,8.4,12,3.5
+434,Employee_434,51.0,New York,147168.0,Engineering,2015-12-11,6.3,25,4.9
+435,Employee_435,58.0,Austin,137051.0,Sales,2023-11-26,9.4,28,3.2
+436,Employee_436,44.0,Miami,69217.0,Sales,2017-10-05,5.8,18,3.3
+437,Employee_437,31.0,Portland,133708.0,Engineering,2021-12-25,5.3,16,4.1
+438,Employee_438,26.0,Austin,77994.0,Sales,2015-07-22,8.6,10,3.8
+439,Employee_439,57.0,Chicago,60036.0,HR,2016-07-26,7.4,27,2.9
+440,Employee_440,55.0,Portland,122275.0,Finance,2015-07-11,9.2,27,3.2
+441,Employee_441,52.0,Miami,142756.0,Finance,2020-08-14,6.9,7,2.7
+442,Employee_442,31.0,New York,94416.0,Engineering,2020-03-28,5.8,22,4.9
+443,Employee_443,40.0,Miami,54587.0,Sales,2024-01-22,9.2,28,2.4
+444,Employee_444,53.0,Austin,140665.0,Marketing,2019-09-13,7.7,4,3.1
+445,Employee_445,22.0,Austin,45645.0,Marketing,2015-11-07,5.9,9,2.1
+446,Employee_446,26.0,Boston,75930.0,Sales,2022-02-09,8.6,6,2.7
+447,Employee_447,25.0,New York,126835.0,Marketing,2020-10-04,,9,4.3
+448,Employee_448,37.0,Phoenix,75090.0,Engineering,2016-03-18,8.0,3,2.6
+449,Employee_449,45.0,Portland,132489.0,Engineering,2018-06-14,7.3,8,2.2
+450,Employee_450,37.0,San Francisco,97142.0,Sales,2017-05-19,9.1,26,3.4
+451,Employee_451,23.0,New York,71475.0,Marketing,2023-12-13,9.1,25,2.0
+452,Employee_452,49.0,San Francisco,63888.0,Engineering,2016-08-07,8.5,13,2.3
+453,Employee_453,53.0,New York,88732.0,Engineering,2019-05-14,5.5,1,4.4
+454,Employee_454,48.0,New York,126623.0,HR,2022-08-31,9.2,24,4.3
+455,Employee_455,41.0,Miami,91305.0,HR,2019-03-18,8.4,8,4.7
+456,Employee_456,45.0,New York,91037.0,Engineering,2024-08-21,8.5,20,4.6
+457,Employee_457,33.0,Boston,54346.0,Sales,2015-12-26,6.8,26,4.0
+458,Employee_458,56.0,Phoenix,45587.0,Finance,2019-09-20,9.4,0,2.2
+459,Employee_459,54.0,Austin,57763.0,Finance,2022-11-06,8.6,22,4.3
+460,Employee_460,54.0,Denver,104165.0,Engineering,2020-09-08,5.6,9,4.5
+461,Employee_461,64.0,San Francisco,114615.0,Engineering,2019-12-08,7.0,9,4.4
+462,Employee_462,58.0,Austin,81116.0,Engineering,2020-07-04,9.4,19,3.5
+463,Employee_463,33.0,Denver,130751.0,Sales,2020-11-25,5.2,24,2.7
+464,Employee_464,24.0,Phoenix,136353.0,HR,2017-04-23,9.8,21,4.5
+465,Employee_465,22.0,Phoenix,135301.0,Engineering,2019-06-14,8.4,28,4.2
+466,Employee_466,54.0,San Francisco,140648.0,Engineering,2022-07-27,8.2,2,4.9
+467,Employee_467,61.0,San Francisco,70556.0,Marketing,2017-06-09,6.4,5,2.5
+468,Employee_468,31.0,Phoenix,104042.0,Sales,2020-06-14,6.2,28,2.7
+469,Employee_469,64.0,Denver,63099.0,Engineering,2020-06-05,9.7,25,2.6
+470,Employee_470,50.0,New York,90096.0,Marketing,2017-08-17,6.5,5,4.4
+471,Employee_471,34.0,Portland,116986.0,Finance,2019-01-08,8.9,20,2.6
+472,Employee_472,33.0,Chicago,58230.0,Engineering,2023-01-19,7.0,1,2.2
+473,Employee_473,52.0,Austin,74009.0,Engineering,2019-01-01,5.7,25,5.0
+474,Employee_474,23.0,Miami,115969.0,Marketing,2017-01-01,5.1,25,2.1
+475,Employee_475,56.0,Austin,78866.0,Sales,2016-08-28,7.7,17,4.5
+476,Employee_476,44.0,Miami,129246.0,Engineering,2021-11-09,9.9,22,3.1
+477,Employee_477,38.0,Denver,,Finance,2016-09-06,6.8,1,4.5
+478,Employee_478,47.0,Miami,86855.0,Engineering,2022-07-08,6.8,11,3.7
+479,Employee_479,29.0,San Francisco,126557.0,Finance,2020-06-27,6.7,21,4.7
+480,Employee_480,50.0,Portland,51416.0,HR,2019-09-16,7.6,4,4.8
+481,Employee_481,47.0,Portland,117516.0,HR,2024-10-06,7.2,19,2.0
+482,Employee_482,31.0,San Francisco,100915.0,Finance,2016-11-04,9.4,6,2.2
+483,Employee_483,47.0,Boston,63058.0,Sales,2018-06-24,7.5,23,2.8
+484,Employee_484,55.0,Denver,121637.0,Engineering,2022-02-03,7.5,15,4.0
+485,Employee_485,62.0,Boston,85718.0,Engineering,2019-05-07,5.7,19,4.7
+486,Employee_486,28.0,Boston,77602.0,HR,2022-12-14,9.9,0,3.4
+487,Employee_487,25.0,Austin,119658.0,Finance,2019-05-31,6.2,0,3.8
+488,Employee_488,32.0,Phoenix,123112.0,Engineering,2017-06-15,5.4,16,2.6
+489,Employee_489,50.0,Austin,103067.0,Engineering,2019-01-02,8.3,26,4.4
+490,Employee_490,57.0,Phoenix,72516.0,Sales,2015-10-05,8.0,0,4.9
+491,Employee_491,46.0,Chicago,132969.0,Marketing,2016-07-05,7.1,20,2.8
+492,Employee_492,42.0,Miami,46089.0,HR,2019-06-25,7.1,19,3.5
+493,Employee_493,57.0,Phoenix,82346.0,HR,2020-11-28,8.9,12,2.3
+494,Employee_494,31.0,San Francisco,119663.0,Marketing,2021-08-29,6.0,29,3.7
+495,Employee_495,58.0,Austin,55487.0,Engineering,2017-01-30,9.1,8,3.5
+496,Employee_496,30.0,Denver,45155.0,Sales,2023-12-07,8.2,14,2.4
+497,Employee_497,45.0,Miami,112494.0,Sales,2024-10-01,7.1,2,3.3
+498,Employee_498,56.0,Chicago,121229.0,HR,2022-07-04,7.3,13,3.0
+499,Employee_499,56.0,Phoenix,149648.0,Sales,2018-12-20,6.3,22,3.6
+500,Employee_500,57.0,Chicago,83547.0,Marketing,2016-02-09,8.8,10,3.8
+501,Employee_501,39.0,Denver,73795.0,Engineering,2018-09-20,7.6,23,2.0
+502,Employee_502,60.0,Boston,100296.0,Marketing,2018-05-17,6.6,21,4.3
+503,Employee_503,53.0,Portland,66447.0,Finance,2015-01-22,8.0,11,4.1
+504,Employee_504,45.0,Denver,81598.0,HR,2016-11-08,10.0,12,3.1
+505,Employee_505,44.0,Seattle,86814.0,Sales,2022-04-12,7.2,25,2.2
+506,Employee_506,53.0,Denver,135751.0,Finance,2020-07-21,9.6,12,4.3
+507,Employee_507,58.0,Chicago,120330.0,Sales,2018-05-16,6.7,0,4.9
+508,Employee_508,33.0,San Francisco,143745.0,Engineering,2020-08-17,5.3,23,2.7
+509,Employee_509,34.0,Austin,132960.0,Engineering,2022-07-12,6.0,9,3.0
+510,Employee_510,44.0,San Francisco,108278.0,Engineering,2019-12-14,7.1,2,2.6
+511,Employee_511,46.0,Chicago,100077.0,Sales,2016-06-12,6.1,23,3.7
+512,Employee_512,56.0,Austin,147932.0,Finance,2020-07-30,5.0,27,2.5
+513,Employee_513,62.0,Seattle,116906.0,Engineering,2022-04-03,9.6,3,3.1
+514,Employee_514,51.0,Portland,54528.0,Finance,2019-08-04,9.2,15,4.1
+515,Employee_515,38.0,Miami,138812.0,Sales,2016-10-18,8.7,7,3.7
+516,Employee_516,41.0,Chicago,95100.0,Finance,2015-06-15,5.8,15,
+517,Employee_517,46.0,Phoenix,53179.0,Sales,2017-04-28,5.6,26,3.3
+518,Employee_518,43.0,Chicago,93781.0,Sales,2016-05-10,5.3,16,3.7
+519,Employee_519,34.0,Chicago,100267.0,HR,2016-08-12,8.6,18,2.0
+520,Employee_520,40.0,Austin,127379.0,Sales,2016-03-04,9.6,21,2.2
+521,Employee_521,57.0,New York,68952.0,Sales,2022-09-22,7.2,14,4.6
+522,Employee_522,33.0,Denver,98798.0,Marketing,2015-06-12,5.6,15,2.2
+523,Employee_523,62.0,New York,143696.0,Engineering,2021-08-10,7.6,14,4.1
+524,Employee_524,40.0,Seattle,95939.0,HR,2024-11-06,6.7,24,4.8
+525,Employee_525,33.0,Phoenix,74516.0,HR,2018-06-16,6.9,1,2.8
+526,Employee_526,30.0,Portland,101526.0,HR,2015-03-13,8.1,10,3.1
+527,Employee_527,28.0,Boston,55449.0,Marketing,2024-08-17,8.6,0,3.7
+528,Employee_528,49.0,Seattle,95290.0,Sales,2016-10-16,5.6,14,4.6
+529,Employee_529,35.0,Boston,131661.0,Engineering,2024-10-20,5.2,25,4.8
+530,Employee_530,,Boston,117954.0,Finance,2015-09-26,10.0,18,4.2
+531,Employee_531,40.0,Portland,67746.0,Sales,2019-11-12,6.2,3,2.3
+532,Employee_532,37.0,San Francisco,112990.0,Marketing,2021-09-28,5.3,10,4.0
+533,Employee_533,26.0,New York,103810.0,Sales,2018-06-22,5.9,4,3.2
+534,Employee_534,56.0,Chicago,128297.0,Sales,2017-10-12,5.2,2,3.4
+535,Employee_535,33.0,Miami,60223.0,Marketing,2022-06-15,7.0,12,2.1
+536,Employee_536,46.0,Boston,117237.0,HR,2017-12-19,9.0,9,2.6
+537,Employee_537,42.0,Phoenix,47597.0,HR,2015-01-06,6.7,10,4.4
+538,Employee_538,57.0,Seattle,110677.0,Engineering,2017-09-08,7.2,17,3.4
+539,Employee_539,44.0,San Francisco,47659.0,Engineering,2022-03-02,8.4,1,2.9
+540,Employee_540,37.0,Boston,131516.0,HR,2016-02-11,7.5,6,3.2
+541,Employee_541,60.0,San Francisco,119567.0,Finance,2024-01-02,9.3,8,4.6
+542,Employee_542,63.0,San Francisco,60037.0,Sales,2020-05-07,9.3,9,4.2
+543,Employee_543,60.0,Boston,91738.0,Finance,2020-09-04,5.0,17,2.8
+544,Employee_544,35.0,Austin,148965.0,Sales,2023-06-04,8.9,22,2.4
+545,Employee_545,52.0,Denver,116678.0,HR,2017-09-12,7.3,6,2.8
+546,Employee_546,,Phoenix,57109.0,Engineering,2024-11-12,9.9,26,4.8
+547,Employee_547,56.0,Chicago,67010.0,Engineering,2016-01-25,7.4,6,3.7
+548,Employee_548,44.0,Chicago,53787.0,Finance,2016-12-10,9.9,2,3.6
+549,Employee_549,50.0,Phoenix,53472.0,Engineering,2022-03-03,8.8,11,3.8
+550,Employee_550,64.0,Austin,68383.0,HR,2019-01-11,6.2,6,3.1
+551,Employee_551,32.0,Chicago,106709.0,Finance,2017-01-23,7.7,16,4.4
+552,Employee_552,39.0,San Francisco,114785.0,Sales,2021-01-02,10.0,25,3.6
+553,Employee_553,33.0,Portland,79518.0,Engineering,2018-11-12,9.3,0,2.4
+554,Employee_554,30.0,Seattle,98909.0,Marketing,2022-10-03,5.5,4,2.4
+555,Employee_555,31.0,New York,63351.0,Engineering,2018-06-26,8.5,15,3.6
+556,Employee_556,38.0,Chicago,114624.0,Sales,2016-06-09,6.7,14,4.8
+557,Employee_557,59.0,Phoenix,98330.0,Finance,2019-01-25,5.0,1,2.9
+558,Employee_558,28.0,Portland,60282.0,Sales,2020-08-22,7.0,8,4.6
+559,Employee_559,34.0,Boston,129866.0,Marketing,2023-01-29,6.2,6,4.3
+560,Employee_560,61.0,Denver,66778.0,HR,2021-08-28,9.1,3,2.7
+561,Employee_561,63.0,Phoenix,69264.0,Engineering,2016-07-09,6.7,19,2.1
+562,Employee_562,30.0,San Francisco,104675.0,Finance,2023-01-13,9.1,17,2.3
+563,Employee_563,48.0,Denver,50075.0,HR,2024-07-02,5.0,20,4.2
+564,Employee_564,23.0,Seattle,120948.0,Sales,2015-01-19,6.5,3,2.6
+565,Employee_565,26.0,Seattle,93454.0,Finance,2016-07-28,6.2,27,3.1
+566,Employee_566,50.0,Austin,73365.0,HR,2024-10-02,6.2,12,3.5
+567,Employee_567,58.0,Miami,117766.0,Finance,2022-08-30,5.3,0,4.2
+568,Employee_568,59.0,Austin,93200.0,Marketing,2017-09-30,5.9,27,2.3
+569,Employee_569,40.0,Portland,56002.0,Marketing,2021-10-02,7.8,23,3.2
+570,Employee_570,29.0,Denver,58947.0,Engineering,2024-05-01,6.5,2,3.5
+571,Employee_571,22.0,Miami,124222.0,Engineering,2021-10-02,7.1,15,3.6
+572,Employee_572,43.0,Boston,139840.0,Marketing,2020-04-22,,29,4.5
+573,Employee_573,38.0,San Francisco,123610.0,Finance,2020-04-23,9.4,21,2.5
+574,Employee_574,28.0,Denver,97142.0,Marketing,2019-06-24,9.5,3,4.4
+575,Employee_575,46.0,Austin,101307.0,Engineering,2019-08-26,7.5,24,4.1
+576,Employee_576,25.0,New York,49493.0,Marketing,2020-12-09,6.7,22,3.7
+577,Employee_577,57.0,Miami,95085.0,Marketing,2016-03-07,5.5,24,4.1
+578,Employee_578,27.0,Miami,79228.0,Finance,2020-09-22,9.8,15,3.2
+579,Employee_579,52.0,San Francisco,124676.0,HR,2020-03-10,5.3,25,2.4
+580,Employee_580,40.0,Chicago,96875.0,Engineering,2020-04-27,6.5,18,4.0
+581,Employee_581,60.0,Seattle,76655.0,Finance,2018-09-02,6.5,0,3.6
+582,Employee_582,48.0,Seattle,88472.0,Marketing,2021-08-25,6.6,4,3.9
+583,Employee_583,31.0,New York,94437.0,Marketing,2015-05-25,5.8,18,3.0
+584,Employee_584,47.0,Portland,94416.0,HR,2024-04-21,8.9,21,4.7
+585,Employee_585,40.0,Portland,104711.0,Engineering,2021-08-07,5.6,23,3.8
+586,Employee_586,60.0,Boston,51816.0,Engineering,2017-12-09,8.2,10,2.3
+587,Employee_587,24.0,Denver,122175.0,Sales,2017-12-24,5.6,12,
+588,Employee_588,34.0,Phoenix,109307.0,Engineering,2021-07-30,5.4,19,4.3
+589,Employee_589,49.0,Chicago,91733.0,HR,2017-03-10,9.5,4,4.4
+590,Employee_590,41.0,Austin,140028.0,Sales,2023-11-10,6.0,20,3.5
+591,Employee_591,49.0,Phoenix,56240.0,Sales,2023-10-18,9.1,3,4.7
+592,Employee_592,29.0,Phoenix,143234.0,Marketing,2022-11-13,7.7,3,2.8
+593,Employee_593,62.0,Miami,137493.0,Marketing,2018-02-25,5.4,3,3.2
+594,Employee_594,60.0,New York,143344.0,Engineering,2021-09-11,9.8,3,4.7
+595,Employee_595,22.0,Seattle,116363.0,Sales,2020-05-10,6.2,19,4.7
+596,Employee_596,24.0,Boston,77762.0,Marketing,2023-01-06,9.3,20,4.1
+597,Employee_597,34.0,Portland,53259.0,HR,2016-04-07,5.8,17,4.6
+598,Employee_598,49.0,New York,95139.0,Marketing,2019-11-10,9.3,17,2.3
+599,Employee_599,46.0,Miami,59849.0,Marketing,2020-08-07,5.1,15,4.6
+600,Employee_600,54.0,Austin,126768.0,Sales,2017-03-18,7.6,8,3.0
+601,Employee_601,59.0,Boston,134709.0,Sales,2015-07-06,8.8,17,2.5
+602,Employee_602,27.0,Miami,99869.0,Finance,2019-10-10,9.7,21,2.7
+603,Employee_603,53.0,Seattle,108095.0,HR,2017-01-01,9.5,1,3.3
+604,Employee_604,42.0,Seattle,115910.0,Sales,2020-04-19,9.1,20,2.8
+605,Employee_605,37.0,Seattle,131710.0,Engineering,2018-04-28,9.4,3,3.0
+606,Employee_606,42.0,New York,68567.0,HR,2018-11-12,6.0,11,2.4
+607,Employee_607,32.0,New York,80292.0,HR,2016-03-04,6.4,6,2.9
+608,Employee_608,58.0,Portland,119813.0,Sales,2022-12-15,6.4,14,3.7
+609,Employee_609,57.0,Portland,142136.0,HR,2018-07-31,6.9,6,3.3
+610,Employee_610,56.0,Austin,96631.0,Sales,2021-04-03,7.0,28,3.0
+611,Employee_611,40.0,Boston,54885.0,Marketing,2018-05-02,7.7,21,4.2
+612,Employee_612,41.0,San Francisco,104659.0,Finance,2018-08-03,5.8,25,4.7
+613,Employee_613,39.0,San Francisco,99306.0,Marketing,2017-02-09,8.5,20,4.3
+614,Employee_614,62.0,Miami,111314.0,Sales,2017-01-27,5.8,16,3.0
+615,Employee_615,35.0,Seattle,110087.0,Sales,2015-05-16,6.6,15,4.2
+616,Employee_616,36.0,Boston,74165.0,Marketing,2017-03-02,7.5,27,2.5
+617,Employee_617,52.0,Phoenix,103929.0,Engineering,2015-06-20,9.0,18,2.4
+618,Employee_618,22.0,New York,112028.0,Engineering,2021-01-15,8.7,8,3.0
+619,Employee_619,24.0,Denver,140998.0,Engineering,2021-02-26,8.2,13,4.4
+620,Employee_620,37.0,Chicago,94812.0,Sales,2024-09-28,5.8,16,2.7
+621,Employee_621,44.0,Austin,95500.0,HR,2019-04-30,7.7,4,2.2
+622,Employee_622,32.0,Seattle,124151.0,Sales,2017-08-19,5.4,1,2.4
+623,Employee_623,33.0,Seattle,103643.0,HR,2022-03-15,6.9,19,4.6
+624,Employee_624,31.0,Seattle,89900.0,Marketing,2024-10-15,7.1,15,3.9
+625,Employee_625,53.0,New York,87946.0,Finance,2017-05-25,5.2,13,2.8
+626,Employee_626,37.0,New York,52851.0,HR,2021-08-15,,13,3.7
+627,Employee_627,29.0,Chicago,61288.0,Engineering,2015-04-13,9.8,26,3.6
+628,Employee_628,59.0,Phoenix,117692.0,Sales,2017-09-28,9.8,0,4.0
+629,Employee_629,33.0,Boston,112580.0,Marketing,2018-02-22,6.8,2,2.7
+630,Employee_630,45.0,Seattle,52368.0,Engineering,2024-04-07,5.2,25,4.6
+631,Employee_631,49.0,San Francisco,130436.0,Marketing,2023-04-12,5.9,6,2.9
+632,Employee_632,29.0,Portland,,Finance,2022-10-16,7.0,25,4.1
+633,Employee_633,49.0,San Francisco,91403.0,Sales,2019-01-21,9.7,14,2.0
+634,Employee_634,57.0,Miami,136170.0,Sales,2024-01-15,5.7,18,3.1
+635,Employee_635,47.0,San Francisco,54168.0,Finance,2016-10-19,8.8,19,3.1
+636,Employee_636,29.0,Miami,131497.0,Sales,2023-01-08,5.5,1,3.6
+637,Employee_637,49.0,Denver,94879.0,HR,2018-05-05,9.9,18,2.2
+638,Employee_638,49.0,Portland,104871.0,Marketing,2022-08-12,6.9,8,4.4
+639,Employee_639,58.0,San Francisco,134388.0,Engineering,2016-02-27,8.9,18,2.7
+640,Employee_640,62.0,Denver,143646.0,Finance,2022-03-04,6.7,26,4.0
+641,Employee_641,57.0,Austin,77174.0,HR,2015-06-20,8.1,4,4.4
+642,Employee_642,48.0,Boston,144751.0,Engineering,2024-06-15,6.0,17,3.7
+643,Employee_643,38.0,Denver,137491.0,Engineering,2021-01-29,5.7,15,4.2
+644,Employee_644,30.0,Boston,51581.0,Finance,2022-06-03,9.7,3,4.0
+645,Employee_645,54.0,San Francisco,116853.0,HR,2016-03-28,9.6,11,3.1
+646,Employee_646,41.0,Phoenix,109046.0,Engineering,2021-07-25,9.4,28,4.4
+647,Employee_647,34.0,Denver,94678.0,Engineering,2020-05-29,8.1,6,2.9
+648,Employee_648,49.0,Portland,71649.0,HR,2019-07-16,9.0,13,3.7
+649,Employee_649,50.0,San Francisco,133668.0,Sales,2021-12-16,5.3,22,4.2
+650,Employee_650,34.0,Seattle,127325.0,Engineering,2022-04-21,6.7,11,3.1
+651,Employee_651,56.0,New York,59567.0,Marketing,2023-06-03,6.6,2,2.9
+652,Employee_652,27.0,Denver,125404.0,HR,2023-08-31,8.2,4,3.4
+653,Employee_653,39.0,Portland,134906.0,Engineering,2023-02-14,6.8,16,4.5
+654,Employee_654,26.0,Austin,141019.0,Finance,2020-08-15,5.7,25,4.8
+655,Employee_655,46.0,Seattle,106944.0,Marketing,2015-10-15,8.0,9,3.6
+656,Employee_656,23.0,Austin,123002.0,Engineering,2019-06-30,9.1,9,4.0
+657,Employee_657,31.0,San Francisco,73803.0,Marketing,2023-10-23,6.9,10,4.7
+658,Employee_658,51.0,New York,63230.0,Marketing,2018-12-18,5.7,16,2.3
+659,Employee_659,26.0,Denver,62862.0,Sales,2020-03-28,6.0,4,2.7
+660,Employee_660,54.0,Denver,88355.0,Marketing,2016-08-30,6.2,12,4.1
+661,Employee_661,22.0,Phoenix,76259.0,Sales,2016-04-01,6.5,9,4.5
+662,Employee_662,39.0,Phoenix,144075.0,HR,2019-10-31,8.2,8,4.6
+663,Employee_663,53.0,San Francisco,132445.0,Sales,2018-05-10,8.0,16,3.2
+664,Employee_664,32.0,San Francisco,75795.0,Finance,2018-05-20,8.5,0,2.3
+665,Employee_665,42.0,New York,53770.0,Engineering,2017-10-26,6.8,3,3.3
+666,Employee_666,47.0,Phoenix,56093.0,HR,2022-04-25,9.1,3,2.7
+667,Employee_667,46.0,Portland,91571.0,HR,2021-08-20,6.0,17,2.9
+668,Employee_668,43.0,Portland,45193.0,Finance,2016-03-22,7.3,8,4.3
+669,Employee_669,48.0,New York,145311.0,Sales,2017-04-14,9.0,29,2.2
+670,Employee_670,34.0,Portland,62569.0,Engineering,2023-09-13,5.9,24,4.5
+671,Employee_671,54.0,Miami,56190.0,Sales,2017-03-21,5.5,28,3.3
+672,Employee_672,55.0,Boston,107824.0,Marketing,2018-11-25,9.4,28,3.8
+673,Employee_673,62.0,New York,87752.0,Sales,2023-09-03,6.7,17,2.3
+674,Employee_674,56.0,New York,77327.0,HR,2018-11-12,8.4,13,3.0
+675,Employee_675,22.0,Chicago,87070.0,Engineering,2017-08-16,5.1,24,2.3
+676,Employee_676,42.0,Seattle,130925.0,Sales,2019-01-15,8.5,14,4.9
+677,Employee_677,27.0,Seattle,85197.0,Engineering,2022-12-06,6.6,5,4.4
+678,Employee_678,49.0,Miami,47261.0,Engineering,2017-03-19,5.3,23,3.4
+679,Employee_679,38.0,Phoenix,138905.0,Marketing,2017-09-05,8.0,9,2.7
+680,Employee_680,26.0,San Francisco,71512.0,Marketing,2021-09-29,6.2,28,4.8
+681,Employee_681,52.0,San Francisco,51716.0,HR,2016-12-26,6.9,14,3.0
+682,Employee_682,26.0,Austin,131795.0,Finance,2024-10-15,,28,2.5
+683,Employee_683,59.0,Miami,73933.0,Engineering,2021-11-06,5.7,3,3.7
+684,Employee_684,24.0,New York,49378.0,Finance,2024-03-16,6.5,17,4.8
+685,Employee_685,44.0,Miami,85583.0,HR,2024-11-14,5.4,17,2.0
+686,Employee_686,58.0,Miami,130371.0,Engineering,2018-05-01,9.6,24,2.7
+687,Employee_687,58.0,Miami,74033.0,Engineering,2021-01-06,5.0,16,4.8
+688,Employee_688,31.0,Seattle,69000.0,Finance,2020-03-18,7.4,11,2.5
+689,Employee_689,31.0,Miami,120868.0,Sales,2022-09-07,5.6,6,2.3
+690,Employee_690,40.0,Boston,87604.0,Marketing,2017-02-17,6.5,15,3.7
+691,Employee_691,38.0,San Francisco,113336.0,Sales,2017-08-30,9.6,10,4.6
+692,Employee_692,42.0,Austin,140074.0,Finance,2022-09-11,5.8,13,3.4
+693,Employee_693,35.0,Boston,140655.0,Marketing,2023-05-08,9.8,2,5.0
+694,Employee_694,30.0,Austin,118869.0,Sales,2019-03-19,6.0,18,4.0
+695,Employee_695,22.0,Chicago,50410.0,Marketing,2018-11-17,8.7,17,2.2
+696,Employee_696,34.0,Austin,128375.0,Engineering,2024-04-10,7.7,29,5.0
+697,Employee_697,25.0,San Francisco,101044.0,Sales,2020-10-24,9.4,9,3.2
+698,Employee_698,22.0,San Francisco,108315.0,Marketing,2016-08-21,7.8,5,2.9
+699,Employee_699,61.0,Miami,141055.0,Marketing,2024-02-24,7.7,12,3.7
+700,Employee_700,53.0,Denver,116344.0,Marketing,2015-08-13,6.0,9,2.9
+701,Employee_701,55.0,Chicago,51796.0,Sales,2019-04-03,5.8,17,2.3
+702,Employee_702,49.0,New York,131716.0,HR,2020-11-30,9.6,25,2.0
+703,Employee_703,52.0,Portland,99245.0,Sales,2021-04-17,6.6,19,3.3
+704,Employee_704,29.0,Austin,88056.0,Finance,2024-01-18,6.9,25,4.5
+705,Employee_705,60.0,Denver,62709.0,Sales,2017-04-20,8.8,15,3.7
+706,Employee_706,47.0,Miami,103557.0,Marketing,2019-12-20,6.7,24,5.0
+707,Employee_707,55.0,Seattle,62543.0,Engineering,2016-12-14,9.8,24,2.9
+708,Employee_708,24.0,New York,82418.0,Sales,2018-01-11,8.7,5,2.8
+709,Employee_709,33.0,Phoenix,139611.0,Sales,2015-05-05,8.0,12,2.5
+710,Employee_710,22.0,Denver,148291.0,Marketing,2023-11-21,9.4,3,2.5
+711,Employee_711,26.0,Seattle,148001.0,Engineering,2017-12-28,5.2,22,2.9
+712,Employee_712,51.0,Chicago,141038.0,Engineering,2023-07-16,6.3,13,4.4
+713,Employee_713,51.0,Miami,61724.0,Finance,2023-01-10,7.3,0,4.7
+714,Employee_714,38.0,New York,48828.0,Sales,2018-07-03,6.1,27,4.9
+715,Employee_715,44.0,New York,62087.0,Engineering,2019-10-17,8.7,19,2.7
+716,Employee_716,36.0,New York,57605.0,Engineering,2015-01-30,9.6,4,4.6
+717,Employee_717,58.0,Chicago,76337.0,HR,2021-05-17,7.1,7,3.0
+718,Employee_718,42.0,Austin,50482.0,HR,2023-02-19,6.7,11,2.3
+719,Employee_719,35.0,Phoenix,110333.0,Engineering,2020-07-10,9.8,1,4.6
+720,Employee_720,23.0,Chicago,137541.0,Finance,2024-01-22,7.2,11,3.9
+721,Employee_721,32.0,Portland,,Engineering,2024-02-02,7.4,4,2.5
+722,Employee_722,60.0,Phoenix,95952.0,Marketing,2021-08-12,6.8,21,3.3
+723,Employee_723,59.0,San Francisco,50463.0,Sales,2016-05-09,9.5,4,2.9
+724,Employee_724,55.0,Miami,115448.0,Finance,2023-06-24,7.8,12,4.2
+725,Employee_725,59.0,Chicago,49648.0,Marketing,2019-05-29,8.8,8,3.4
+726,Employee_726,55.0,Seattle,78623.0,Finance,2016-12-18,9.1,9,5.0
+727,Employee_727,39.0,Phoenix,104156.0,Marketing,2024-10-01,6.7,0,2.2
+728,Employee_728,51.0,Portland,80634.0,Sales,2017-10-13,7.2,29,3.1
+729,Employee_729,36.0,San Francisco,89602.0,Sales,2024-10-05,9.2,2,3.4
+730,Employee_730,48.0,Austin,94334.0,HR,2018-08-30,6.8,29,3.5
+731,Employee_731,55.0,Seattle,113648.0,Marketing,2016-08-28,9.0,17,2.9
+732,Employee_732,59.0,Phoenix,67054.0,HR,2016-01-10,9.7,11,4.2
+733,Employee_733,54.0,Miami,115028.0,Marketing,2022-05-10,8.1,28,4.6
+734,Employee_734,45.0,Seattle,67207.0,HR,2020-05-14,,2,4.8
+735,Employee_735,36.0,San Francisco,125650.0,Sales,2017-11-14,9.0,25,4.4
+736,Employee_736,51.0,Seattle,144821.0,Finance,2018-09-19,9.2,24,4.6
+737,Employee_737,63.0,Boston,126554.0,HR,2024-05-19,7.0,28,3.7
+738,Employee_738,38.0,Denver,66386.0,Marketing,2015-04-26,5.3,29,4.5
+739,Employee_739,26.0,Austin,128276.0,Marketing,2020-09-26,7.0,8,2.9
+740,Employee_740,50.0,San Francisco,104518.0,Sales,2019-12-07,8.4,25,3.2
+741,Employee_741,,Seattle,97781.0,Marketing,2020-11-16,7.3,1,3.0
+742,Employee_742,31.0,Denver,97780.0,Engineering,2019-01-22,8.7,29,3.4
+743,Employee_743,38.0,Denver,106440.0,Finance,2019-03-27,6.8,2,2.9
+744,Employee_744,31.0,Seattle,89199.0,HR,2019-06-09,8.2,13,4.9
+745,Employee_745,38.0,Miami,106035.0,Finance,2021-09-18,5.9,3,2.9
+746,Employee_746,41.0,Boston,53210.0,Sales,2023-12-30,8.7,24,2.3
+747,Employee_747,45.0,Chicago,89363.0,HR,2016-11-15,7.7,18,3.6
+748,Employee_748,26.0,Boston,123279.0,HR,2023-01-29,6.0,12,2.2
+749,Employee_749,55.0,Seattle,105348.0,Engineering,2021-12-25,,6,2.3
+750,Employee_750,27.0,Austin,100284.0,Sales,2019-01-11,8.7,11,2.7
+751,Employee_751,23.0,Chicago,117124.0,Marketing,2023-01-20,,2,3.4
+752,Employee_752,34.0,San Francisco,113847.0,Engineering,2019-05-19,6.1,22,3.3
+753,Employee_753,64.0,Boston,67432.0,Engineering,2021-04-24,9.8,22,4.4
+754,Employee_754,64.0,Seattle,109089.0,Finance,2022-12-01,8.6,8,4.2
+755,Employee_755,32.0,Boston,100398.0,Finance,2020-12-08,9.8,1,3.3
+756,Employee_756,44.0,Chicago,144291.0,Finance,2017-03-20,7.1,28,3.0
+757,Employee_757,37.0,Portland,48321.0,Engineering,2017-09-04,7.4,21,2.9
+758,Employee_758,52.0,Phoenix,,Marketing,2020-10-02,9.5,8,4.3
+759,Employee_759,32.0,Boston,82383.0,HR,2023-05-25,7.6,11,2.2
+760,Employee_760,37.0,San Francisco,123682.0,Finance,2018-09-16,8.5,11,2.0
+761,Employee_761,29.0,San Francisco,124190.0,Marketing,2017-02-22,6.3,14,4.4
+762,Employee_762,25.0,New York,97893.0,Sales,2015-08-29,7.2,1,3.4
+763,Employee_763,61.0,Boston,80820.0,Finance,2019-11-14,5.6,17,2.4
+764,Employee_764,25.0,Phoenix,111262.0,HR,2019-04-03,6.0,12,2.7
+765,Employee_765,46.0,Miami,48760.0,Sales,2016-04-27,5.0,13,4.8
+766,Employee_766,24.0,Denver,67190.0,Sales,2017-10-09,5.2,4,4.6
+767,Employee_767,53.0,Phoenix,112411.0,HR,2015-07-06,9.9,25,4.1
+768,Employee_768,24.0,Denver,68377.0,Finance,2020-02-25,6.2,9,3.4
+769,Employee_769,48.0,Denver,91737.0,Engineering,2022-05-27,8.3,11,3.6
+770,Employee_770,50.0,Portland,114569.0,HR,2021-04-28,9.2,9,4.9
+771,Employee_771,53.0,New York,83211.0,HR,2017-08-10,7.8,23,4.9
+772,Employee_772,40.0,Phoenix,127909.0,HR,2018-10-19,5.8,10,2.6
+773,Employee_773,42.0,Phoenix,48744.0,Sales,2016-05-05,8.6,24,4.4
+774,Employee_774,26.0,Portland,69995.0,Marketing,2016-03-06,8.0,1,2.6
+775,Employee_775,39.0,Boston,61977.0,Engineering,2015-08-27,8.7,4,2.6
+776,Employee_776,49.0,Boston,142938.0,Finance,2021-06-09,8.8,29,4.0
+777,Employee_777,63.0,Boston,79542.0,Finance,2021-06-03,9.9,6,3.2
+778,Employee_778,43.0,Austin,55651.0,Marketing,2015-03-17,7.9,5,4.8
+779,Employee_779,42.0,Denver,144239.0,HR,2018-09-18,6.7,21,2.3
+780,Employee_780,27.0,Austin,123931.0,Engineering,2020-04-07,8.2,22,3.5
+781,Employee_781,22.0,New York,140344.0,Finance,2023-05-05,5.3,2,4.8
+782,Employee_782,26.0,Portland,147112.0,Finance,2019-11-17,9.5,12,4.7
+783,Employee_783,62.0,Phoenix,61715.0,HR,2022-05-13,5.6,2,2.5
+784,Employee_784,33.0,Denver,89409.0,Marketing,2024-09-15,6.6,25,3.1
+785,Employee_785,47.0,Austin,69306.0,Engineering,2017-04-06,9.1,24,3.9
+786,Employee_786,55.0,Austin,64086.0,Marketing,2021-05-19,8.0,29,2.5
+787,Employee_787,35.0,Seattle,59376.0,Marketing,2016-08-13,7.0,23,4.9
+788,Employee_788,47.0,Austin,106350.0,Engineering,2020-10-20,7.4,20,4.7
+789,Employee_789,48.0,Miami,116425.0,Engineering,2024-02-17,9.3,5,2.5
+790,Employee_790,30.0,Phoenix,148358.0,Finance,2022-07-13,6.7,10,2.4
+791,Employee_791,47.0,Miami,81636.0,Finance,2020-03-17,9.3,27,2.3
+792,Employee_792,43.0,Phoenix,131120.0,Engineering,2020-03-25,5.4,25,4.7
+793,Employee_793,51.0,Portland,96649.0,Sales,2016-07-28,8.9,16,2.6
+794,Employee_794,64.0,Phoenix,79610.0,Finance,2023-05-06,9.2,9,3.2
+795,Employee_795,38.0,Miami,55058.0,Sales,2017-06-10,5.9,11,3.3
+796,Employee_796,47.0,Phoenix,119637.0,Engineering,2020-08-21,7.2,16,3.8
+797,Employee_797,57.0,Portland,123033.0,Finance,2015-05-21,5.8,3,2.2
+798,Employee_798,22.0,Portland,115194.0,Marketing,2019-11-25,8.5,1,2.7
+799,Employee_799,29.0,New York,121917.0,Engineering,2024-12-05,7.7,10,4.8
+800,Employee_800,56.0,Phoenix,109200.0,HR,2015-01-17,8.2,6,4.7
+801,Employee_801,36.0,Seattle,91619.0,Sales,2017-12-22,6.0,1,4.3
+802,Employee_802,43.0,Boston,62154.0,Engineering,2015-09-10,6.1,25,2.1
+803,Employee_803,35.0,San Francisco,64539.0,Engineering,2016-04-09,5.2,17,3.0
+804,Employee_804,47.0,Portland,105058.0,Finance,2016-01-11,6.6,20,3.9
+805,Employee_805,49.0,Chicago,107068.0,Finance,2020-01-02,7.8,3,2.8
+806,Employee_806,44.0,Boston,122313.0,Finance,2023-04-17,9.3,7,4.7
+807,Employee_807,35.0,Denver,144932.0,HR,2016-06-03,8.3,19,3.9
+808,Employee_808,45.0,Phoenix,75373.0,Finance,2020-02-04,7.2,13,2.2
+809,Employee_809,23.0,Miami,78154.0,Engineering,2015-03-31,9.8,11,4.7
+810,Employee_810,47.0,San Francisco,51031.0,Finance,2016-12-20,8.6,21,4.9
+811,Employee_811,35.0,Chicago,138533.0,Marketing,2022-10-22,9.7,20,2.2
+812,Employee_812,28.0,Boston,116975.0,Finance,2022-10-14,7.6,26,
+813,Employee_813,24.0,Phoenix,67785.0,HR,2016-09-21,6.3,29,2.9
+814,Employee_814,44.0,New York,123928.0,Marketing,2020-02-28,5.3,17,3.2
+815,Employee_815,64.0,Denver,73669.0,Engineering,2023-11-21,8.6,10,2.5
+816,Employee_816,39.0,San Francisco,139475.0,Engineering,2015-03-17,5.6,28,3.7
+817,Employee_817,59.0,Seattle,47282.0,Sales,2017-07-14,6.5,27,4.9
+818,Employee_818,56.0,New York,79624.0,Marketing,2021-09-13,7.7,29,3.5
+819,Employee_819,36.0,Chicago,93438.0,Sales,2019-12-11,7.8,7,2.2
+820,Employee_820,46.0,San Francisco,134900.0,Marketing,2017-08-27,8.0,1,3.9
+821,Employee_821,58.0,New York,112534.0,Marketing,2017-12-30,5.8,24,3.0
+822,Employee_822,49.0,Denver,76705.0,HR,2020-07-21,6.9,14,4.6
+823,Employee_823,31.0,Seattle,83244.0,Sales,2023-11-26,8.1,8,3.3
+824,Employee_824,60.0,New York,119964.0,HR,2023-10-01,9.8,18,2.6
+825,Employee_825,38.0,Austin,82437.0,Marketing,2018-11-05,8.6,19,2.6
+826,Employee_826,60.0,Seattle,122872.0,Engineering,2024-03-18,9.6,7,4.3
+827,Employee_827,,Chicago,119878.0,Marketing,2022-10-15,8.8,24,2.8
+828,Employee_828,47.0,Denver,117982.0,HR,2015-07-14,8.0,18,4.3
+829,Employee_829,46.0,Phoenix,95583.0,Sales,2015-08-16,6.0,4,2.6
+830,Employee_830,38.0,Miami,83392.0,Sales,2024-08-03,8.3,10,3.0
+831,Employee_831,34.0,Miami,52461.0,HR,2018-12-30,8.1,14,3.4
+832,Employee_832,41.0,Miami,145123.0,Sales,2016-04-05,8.0,7,4.8
+833,Employee_833,46.0,San Francisco,55516.0,Finance,2016-09-09,7.4,18,4.8
+834,Employee_834,25.0,Chicago,124285.0,Engineering,2023-06-20,7.6,22,2.6
+835,Employee_835,31.0,Denver,62514.0,Engineering,2015-03-05,6.7,26,3.1
+836,Employee_836,24.0,Seattle,145962.0,Engineering,2021-01-21,7.6,7,2.4
+837,Employee_837,62.0,San Francisco,81268.0,Sales,2020-09-05,6.0,25,3.5
+838,Employee_838,39.0,Chicago,135486.0,Sales,2024-04-05,9.0,26,3.4
+839,Employee_839,57.0,Phoenix,145424.0,Marketing,2023-05-18,5.9,29,4.7
+840,Employee_840,43.0,Austin,81788.0,Marketing,2015-10-12,5.4,18,4.8
+841,Employee_841,55.0,Denver,120749.0,Engineering,2019-08-11,7.2,17,3.2
+842,Employee_842,29.0,Miami,106049.0,Finance,2021-05-17,8.3,9,3.5
+843,Employee_843,61.0,New York,107493.0,Marketing,2017-04-17,7.2,28,4.7
+844,Employee_844,40.0,Denver,81027.0,Marketing,2017-04-10,6.4,6,4.4
+845,Employee_845,63.0,Portland,138547.0,Sales,2018-04-02,7.8,27,2.0
+846,Employee_846,62.0,Chicago,87849.0,Finance,2023-02-13,6.7,8,3.0
+847,Employee_847,58.0,Boston,145127.0,Engineering,2015-08-12,9.7,0,3.3
+848,Employee_848,27.0,Phoenix,62858.0,Marketing,2017-02-22,9.6,18,2.7
+849,Employee_849,47.0,Austin,129162.0,Finance,2023-10-23,7.5,4,2.6
+850,Employee_850,55.0,Phoenix,124003.0,Finance,2023-04-01,6.6,18,2.1
+851,Employee_851,27.0,Denver,97395.0,Engineering,2017-08-07,8.7,0,3.9
+852,Employee_852,58.0,Boston,84758.0,Finance,2023-06-29,5.2,14,2.8
+853,Employee_853,54.0,Portland,99312.0,Finance,2015-02-14,7.4,15,2.2
+854,Employee_854,43.0,Seattle,113670.0,Finance,2019-12-16,6.7,22,2.7
+855,Employee_855,42.0,New York,127279.0,Marketing,2016-04-15,9.6,6,4.4
+856,Employee_856,27.0,Boston,60434.0,Engineering,2020-09-12,5.1,25,4.6
+857,Employee_857,27.0,Chicago,109047.0,Finance,2022-05-24,7.8,11,3.4
+858,Employee_858,25.0,Miami,92775.0,Finance,2024-07-30,8.7,7,3.2
+859,Employee_859,51.0,Portland,120769.0,Marketing,2017-04-09,7.4,4,4.9
+860,Employee_860,32.0,New York,111677.0,Engineering,2020-03-24,5.4,9,2.6
+861,Employee_861,51.0,Austin,128555.0,Sales,2021-03-18,9.9,27,2.6
+862,Employee_862,52.0,Miami,130920.0,Marketing,2020-03-06,7.6,20,2.9
+863,Employee_863,45.0,Denver,90734.0,Engineering,2022-01-25,8.1,4,2.5
+864,Employee_864,30.0,Boston,146665.0,Finance,2016-11-22,6.2,16,3.1
+865,Employee_865,24.0,New York,133503.0,Engineering,2018-10-22,7.4,25,4.7
+866,Employee_866,52.0,San Francisco,85603.0,Engineering,2017-07-20,7.1,4,3.8
+867,Employee_867,61.0,Seattle,121708.0,Engineering,2017-04-20,5.4,21,3.2
+868,Employee_868,58.0,Seattle,126926.0,Sales,2023-05-17,5.5,14,4.8
+869,Employee_869,57.0,Portland,113803.0,Engineering,2020-04-22,9.2,12,2.1
+870,Employee_870,45.0,Austin,84332.0,Sales,2019-04-23,6.2,27,2.6
+871,Employee_871,52.0,Portland,136703.0,Finance,2022-03-14,6.0,0,3.7
+872,Employee_872,27.0,San Francisco,66312.0,Sales,2023-09-23,7.5,10,3.8
+873,Employee_873,23.0,Chicago,138376.0,Finance,2021-04-05,8.8,22,2.1
+874,Employee_874,41.0,Austin,129526.0,Finance,2024-04-29,5.3,0,3.2
+875,Employee_875,49.0,Phoenix,89179.0,Sales,2021-10-24,7.9,10,3.9
+876,Employee_876,32.0,Chicago,116442.0,Marketing,2015-05-28,5.6,17,4.1
+877,Employee_877,25.0,Austin,85379.0,HR,2017-10-29,5.2,17,3.9
+878,Employee_878,36.0,Austin,62297.0,Engineering,2018-08-04,5.3,20,3.0
+879,Employee_879,27.0,San Francisco,47011.0,HR,2016-01-23,9.2,29,2.3
+880,Employee_880,51.0,Denver,89014.0,Engineering,2023-07-19,5.6,25,3.3
+881,Employee_881,59.0,San Francisco,56738.0,Engineering,2020-02-17,5.2,15,2.4
+882,Employee_882,23.0,Austin,139333.0,Finance,2024-10-28,7.2,12,4.8
+883,Employee_883,36.0,New York,92498.0,Engineering,2017-07-04,9.2,6,3.4
+884,Employee_884,32.0,Chicago,56120.0,Engineering,2020-02-22,6.3,0,3.0
+885,Employee_885,29.0,San Francisco,53767.0,Sales,2022-05-09,7.1,25,4.3
+886,Employee_886,47.0,Denver,67852.0,HR,2015-10-05,5.2,15,3.5
+887,Employee_887,26.0,Boston,124239.0,Sales,2020-05-31,7.2,0,2.9
+888,Employee_888,27.0,Portland,45929.0,Engineering,2020-02-03,7.9,16,4.4
+889,Employee_889,47.0,Austin,122487.0,Finance,2023-04-25,7.9,5,4.6
+890,Employee_890,25.0,Phoenix,136575.0,Sales,2024-03-25,6.7,1,4.0
+891,Employee_891,40.0,Boston,140040.0,Sales,2019-12-31,6.6,16,2.1
+892,Employee_892,41.0,Seattle,62438.0,Marketing,2022-03-21,5.5,5,3.7
+893,Employee_893,54.0,Miami,93515.0,Engineering,2020-01-08,6.8,13,4.3
+894,Employee_894,41.0,Denver,50744.0,Finance,2022-05-20,5.5,17,2.4
+895,Employee_895,33.0,Phoenix,128820.0,Sales,2016-09-09,,5,2.7
+896,Employee_896,22.0,Miami,87417.0,Sales,2019-06-19,9.8,9,4.6
+897,Employee_897,47.0,Denver,52069.0,Finance,2020-12-22,9.9,23,2.1
+898,Employee_898,35.0,New York,87359.0,Engineering,2016-08-02,9.3,17,4.3
+899,Employee_899,59.0,Portland,64799.0,Marketing,2018-03-16,8.0,26,3.4
+900,Employee_900,58.0,Boston,143746.0,Sales,2016-05-04,8.5,8,3.3
+901,Employee_901,32.0,Chicago,138762.0,Marketing,2021-11-30,6.4,7,2.0
+902,Employee_902,57.0,Denver,115188.0,HR,2018-03-28,8.2,27,4.5
+903,Employee_903,,Chicago,134859.0,Engineering,2016-01-19,7.3,9,3.1
+904,Employee_904,64.0,Portland,52597.0,HR,2015-06-12,7.4,16,3.6
+905,Employee_905,24.0,Austin,92093.0,HR,2021-10-24,8.8,22,4.0
+906,Employee_906,54.0,Seattle,82226.0,HR,2020-02-20,6.4,29,
+907,Employee_907,27.0,Boston,117127.0,Engineering,2018-04-27,6.6,28,4.9
+908,Employee_908,31.0,Portland,136369.0,Engineering,2021-09-28,9.6,25,3.6
+909,Employee_909,26.0,Portland,122362.0,Finance,2018-09-24,5.3,5,3.2
+910,Employee_910,44.0,New York,71417.0,Marketing,2019-06-19,7.4,13,4.9
+911,Employee_911,31.0,Miami,63693.0,Marketing,2018-04-19,9.6,21,3.9
+912,Employee_912,23.0,Seattle,124674.0,Finance,2015-10-15,8.1,21,2.9
+913,Employee_913,34.0,Boston,,Finance,2020-02-01,7.7,5,2.4
+914,Employee_914,61.0,Austin,47169.0,HR,2015-07-06,6.2,25,4.5
+915,Employee_915,23.0,Austin,129092.0,Finance,2020-03-22,6.7,6,3.1
+916,Employee_916,41.0,San Francisco,67052.0,Sales,2018-03-07,9.3,11,4.0
+917,Employee_917,22.0,Portland,116849.0,Marketing,2015-05-10,7.8,2,3.4
+918,Employee_918,58.0,Denver,118851.0,Finance,2021-02-19,7.6,13,2.6
+919,Employee_919,30.0,New York,53036.0,Sales,2021-06-21,5.5,21,3.8
+920,Employee_920,38.0,Seattle,76778.0,Sales,2020-03-02,5.1,18,2.2
+921,Employee_921,30.0,Austin,72734.0,Sales,2015-05-24,9.8,22,3.2
+922,Employee_922,32.0,Boston,68173.0,Sales,2015-01-16,6.9,15,3.6
+923,Employee_923,36.0,San Francisco,75403.0,HR,2024-03-27,8.0,6,3.3
+924,Employee_924,45.0,Boston,111321.0,Sales,2021-10-06,5.4,7,4.2
+925,Employee_925,59.0,New York,116675.0,HR,2015-09-02,8.4,17,4.5
+926,Employee_926,56.0,Denver,51344.0,HR,2017-07-15,9.7,24,4.3
+927,Employee_927,51.0,San Francisco,63800.0,Sales,2023-09-14,7.9,12,2.1
+928,Employee_928,52.0,San Francisco,70372.0,Marketing,2023-08-26,5.6,20,2.6
+929,Employee_929,26.0,Miami,106516.0,Sales,2020-12-16,7.9,8,3.6
+930,Employee_930,35.0,Seattle,65538.0,Sales,2017-06-25,8.8,9,4.8
+931,Employee_931,32.0,San Francisco,108918.0,Sales,2017-06-05,7.0,20,4.5
+932,Employee_932,30.0,Miami,59973.0,Marketing,2015-12-07,9.4,22,4.5
+933,Employee_933,55.0,Miami,116155.0,Engineering,2020-08-13,8.2,26,2.9
+934,Employee_934,33.0,New York,145240.0,Engineering,2024-04-21,9.5,8,3.3
+935,Employee_935,56.0,Chicago,104500.0,HR,2018-12-04,8.1,14,3.4
+936,Employee_936,56.0,Boston,81575.0,HR,2015-11-02,5.7,19,2.5
+937,Employee_937,22.0,Denver,87261.0,Marketing,2017-06-26,6.5,1,
+938,Employee_938,61.0,Phoenix,72716.0,Finance,2022-04-08,6.0,24,4.8
+939,Employee_939,43.0,Boston,48236.0,Engineering,2024-01-10,9.5,12,2.7
+940,Employee_940,50.0,San Francisco,60848.0,HR,2018-10-03,8.8,1,2.7
+941,Employee_941,29.0,Denver,47352.0,Engineering,2023-04-28,8.4,18,2.3
+942,Employee_942,32.0,Austin,46932.0,Marketing,2015-11-17,6.5,25,4.8
+943,Employee_943,62.0,Chicago,121449.0,Marketing,2016-07-12,5.9,1,
+944,Employee_944,58.0,Austin,53556.0,Finance,2018-04-19,8.8,2,4.0
+945,Employee_945,35.0,Austin,131836.0,Finance,2022-04-19,7.4,5,4.7
+946,Employee_946,51.0,Seattle,50498.0,Marketing,2022-07-21,6.1,2,3.0
+947,Employee_947,56.0,Boston,121118.0,HR,2018-11-10,8.1,9,3.9
+948,Employee_948,42.0,Phoenix,95098.0,Engineering,2019-06-30,5.2,23,2.1
+949,Employee_949,58.0,New York,109386.0,Sales,2018-02-05,6.6,26,2.6
+950,Employee_950,26.0,Phoenix,54569.0,Finance,2022-01-22,7.3,5,4.5
+951,Employee_951,40.0,Austin,101882.0,Sales,2021-09-23,5.7,22,4.3
+952,Employee_952,35.0,San Francisco,115393.0,HR,2024-03-21,9.9,15,3.1
+953,Employee_953,47.0,Chicago,45340.0,Finance,2017-03-28,6.0,16,3.1
+954,Employee_954,25.0,Portland,88949.0,Sales,2018-04-09,5.7,18,3.6
+955,Employee_955,46.0,Phoenix,127302.0,HR,2024-04-25,6.0,2,2.0
+956,Employee_956,63.0,Austin,107443.0,Engineering,2021-12-15,8.8,17,2.7
+957,Employee_957,46.0,Chicago,136668.0,HR,2023-12-11,7.1,6,2.6
+958,Employee_958,39.0,Denver,119027.0,Finance,2015-01-12,7.8,8,2.8
+959,Employee_959,61.0,Boston,45138.0,Marketing,2015-07-14,5.1,19,4.4
+960,Employee_960,29.0,Miami,45358.0,Engineering,2021-12-12,5.2,11,2.8
+961,Employee_961,60.0,Seattle,120250.0,Sales,2022-10-13,7.2,4,2.6
+962,Employee_962,61.0,Chicago,130376.0,Finance,2023-01-07,9.1,2,3.5
+963,Employee_963,35.0,San Francisco,144931.0,Marketing,2021-02-07,9.4,10,4.6
+964,Employee_964,53.0,San Francisco,75654.0,HR,2023-03-29,5.4,24,2.7
+965,Employee_965,59.0,Chicago,70879.0,Marketing,2016-10-17,7.7,29,2.2
+966,Employee_966,54.0,San Francisco,126532.0,Finance,2020-04-05,9.6,3,3.1
+967,Employee_967,44.0,Boston,100778.0,Finance,2024-04-10,6.9,4,4.2
+968,Employee_968,36.0,San Francisco,82772.0,Marketing,2022-07-04,9.1,0,3.7
+969,Employee_969,54.0,Phoenix,103478.0,HR,2020-09-08,5.7,26,4.5
+970,Employee_970,46.0,Miami,109353.0,Marketing,2019-06-08,9.7,27,4.9
+971,Employee_971,38.0,San Francisco,71762.0,Finance,2018-01-24,8.8,28,4.4
+972,Employee_972,54.0,Miami,58283.0,Finance,2024-06-14,9.7,17,3.8
+973,Employee_973,,Austin,108922.0,Sales,2017-02-16,8.4,11,3.5
+974,Employee_974,35.0,New York,84420.0,Sales,2016-03-19,6.8,12,2.1
+975,Employee_975,61.0,Boston,100568.0,Engineering,2015-10-25,9.7,8,5.0
+976,Employee_976,61.0,New York,130090.0,Finance,2017-03-18,6.4,1,3.2
+977,Employee_977,60.0,Austin,65219.0,Sales,2019-10-27,6.7,4,2.5
+978,Employee_978,27.0,Boston,102169.0,Marketing,2017-04-24,8.5,12,4.0
+979,Employee_979,27.0,Chicago,145455.0,HR,2017-10-12,8.8,15,2.9
+980,Employee_980,24.0,Chicago,119965.0,Marketing,2018-10-16,9.6,15,3.8
+981,Employee_981,28.0,Miami,91840.0,HR,2018-10-29,6.0,23,3.8
+982,Employee_982,29.0,Austin,89695.0,Sales,2016-07-07,9.0,2,3.3
+983,Employee_983,63.0,Miami,129754.0,Engineering,2021-06-08,8.7,21,4.5
+984,Employee_984,36.0,Seattle,122988.0,Marketing,2016-02-25,5.3,3,2.8
+985,Employee_985,50.0,San Francisco,103342.0,Marketing,2018-06-23,6.9,10,3.3
+986,Employee_986,54.0,Portland,63951.0,Marketing,2018-06-14,6.4,22,3.6
+987,Employee_987,51.0,Seattle,46307.0,HR,2024-11-14,6.5,25,4.0
+988,Employee_988,60.0,San Francisco,125388.0,Sales,2015-07-04,9.9,13,4.4
+989,Employee_989,48.0,Boston,135768.0,Marketing,2016-04-12,8.2,28,3.2
+990,Employee_990,57.0,Miami,80428.0,Marketing,2022-09-02,8.6,2,3.9
+991,Employee_991,50.0,Boston,137021.0,Engineering,2021-08-07,9.9,15,2.5
+992,Employee_992,59.0,Boston,120774.0,Engineering,2018-07-30,6.9,21,4.8
+993,Employee_993,54.0,San Francisco,83975.0,Sales,2019-04-26,9.0,14,3.1
+994,Employee_994,58.0,Austin,46140.0,Sales,2015-12-02,7.2,27,4.2
+995,Employee_995,48.0,San Francisco,69842.0,Finance,2021-01-18,9.3,9,2.1
+996,Employee_996,54.0,Denver,71421.0,Engineering,2023-11-06,5.9,8,2.6
+997,Employee_997,25.0,Chicago,46708.0,Finance,2019-02-06,9.7,10,3.5
+998,Employee_998,43.0,Chicago,48630.0,HR,2024-04-16,6.1,15,4.6
+999,Employee_999,23.0,Seattle,64595.0,Finance,2020-08-21,6.6,9,3.6
+1000,Employee_1000,31.0,Chicago,121021.0,Marketing,2018-12-18,8.8,16,4.8
+1001,Employee_1001,26.0,San Francisco,73308.0,Finance,2023-08-11,7.0,18,3.5
+1002,Employee_1002,31.0,Phoenix,89789.0,Sales,2016-08-10,8.0,1,
+1003,Employee_1003,54.0,Miami,100690.0,HR,2020-02-25,7.2,23,2.4
+1004,Employee_1004,59.0,San Francisco,71086.0,Marketing,2015-07-20,8.7,22,4.4
+1005,Employee_1005,34.0,San Francisco,61859.0,Finance,2016-06-05,6.1,1,2.7
+1006,Employee_1006,52.0,Portland,52684.0,HR,2020-03-02,5.3,5,
+1007,Employee_1007,57.0,Miami,136088.0,HR,2021-12-27,6.5,18,4.7
+1008,Employee_1008,45.0,Denver,46207.0,Marketing,2019-09-08,7.4,7,4.8
+1009,Employee_1009,36.0,Chicago,91099.0,Finance,2017-02-26,5.8,25,3.6
+1010,Employee_1010,50.0,Miami,,HR,2023-07-08,6.8,28,4.0
+1011,Employee_1011,29.0,Chicago,111093.0,HR,2015-03-01,7.0,2,4.3
+1012,Employee_1012,26.0,Seattle,74689.0,Engineering,2016-07-31,5.3,25,2.4
+1013,Employee_1013,50.0,Miami,93651.0,HR,2015-11-17,7.9,13,3.8
+1014,Employee_1014,25.0,Chicago,58893.0,Engineering,2018-12-29,9.4,24,2.1
+1015,Employee_1015,33.0,Denver,142808.0,Finance,2024-07-11,5.8,15,3.5
+1016,Employee_1016,23.0,New York,111418.0,Finance,2020-07-30,8.0,0,2.5
+1017,Employee_1017,48.0,Boston,148065.0,Finance,2017-07-11,8.3,20,2.5
+1018,Employee_1018,52.0,Boston,105011.0,Sales,2018-11-10,7.1,2,3.1
+1019,Employee_1019,57.0,Denver,83635.0,Finance,2019-08-22,8.5,21,3.3
+1020,Employee_1020,57.0,Portland,101115.0,HR,2016-07-22,7.1,25,3.9
+1021,Employee_1021,47.0,New York,140071.0,Marketing,2018-01-06,7.5,17,2.2
+1022,Employee_1022,64.0,Seattle,123405.0,Engineering,2023-12-10,5.0,8,3.5
+1023,Employee_1023,48.0,Denver,117702.0,Sales,2024-03-10,8.5,5,2.5
+1024,Employee_1024,26.0,Boston,123518.0,Finance,2016-06-10,8.3,22,3.7
+1025,Employee_1025,41.0,Boston,148651.0,Finance,2022-01-15,5.2,20,3.9
+1026,Employee_1026,32.0,Boston,117805.0,Marketing,2022-04-14,6.8,24,3.7
+1027,Employee_1027,31.0,Austin,103954.0,Marketing,2023-11-02,9.9,0,4.2
+1028,Employee_1028,61.0,Denver,73064.0,Sales,2024-05-04,7.1,20,3.0
+1029,Employee_1029,59.0,San Francisco,124063.0,Engineering,2020-12-12,7.5,26,4.3
+1030,Employee_1030,27.0,Seattle,47454.0,Finance,2017-05-20,9.5,9,3.3
+1031,Employee_1031,29.0,Boston,65878.0,Sales,2015-10-07,8.6,26,3.5
+1032,Employee_1032,44.0,Chicago,96098.0,HR,2023-02-12,7.9,5,3.9
+1033,Employee_1033,47.0,Denver,107154.0,HR,2022-04-23,9.0,22,2.1
+1034,Employee_1034,64.0,Austin,57991.0,Sales,2022-12-03,9.3,11,4.0
+1035,Employee_1035,33.0,Denver,113344.0,Finance,2020-03-07,7.3,3,3.9
+1036,Employee_1036,47.0,Seattle,149946.0,Sales,2019-10-18,,27,2.9
+1037,Employee_1037,34.0,Austin,81593.0,Finance,2016-11-04,6.9,12,2.3
+1038,Employee_1038,61.0,Seattle,81304.0,Marketing,2018-02-25,9.8,16,2.3
+1039,Employee_1039,39.0,Denver,75386.0,Sales,2021-06-19,8.5,26,4.8
+1040,Employee_1040,46.0,San Francisco,100220.0,Finance,2015-11-28,5.4,7,4.1
+1041,Employee_1041,54.0,Seattle,114338.0,Sales,2018-03-19,9.3,25,2.4
+1042,Employee_1042,61.0,Austin,139289.0,Sales,2020-08-01,7.4,19,3.1
+1043,Employee_1043,64.0,Austin,66083.0,Finance,2019-01-17,5.3,2,3.8
+1044,Employee_1044,33.0,Seattle,63354.0,Finance,2015-02-05,7.7,11,4.5
+1045,Employee_1045,57.0,Phoenix,67190.0,Engineering,2019-09-05,7.1,6,2.1
+1046,Employee_1046,25.0,Denver,51142.0,Sales,2018-12-14,9.4,11,2.7
+1047,Employee_1047,26.0,Phoenix,73398.0,HR,2023-06-21,6.0,1,4.7
+1048,Employee_1048,58.0,Portland,96971.0,Sales,2021-03-03,9.1,23,2.0
+1049,Employee_1049,29.0,Denver,86862.0,Sales,2022-05-10,7.8,13,2.6
+1050,Employee_1050,63.0,Seattle,143668.0,Finance,2022-12-05,5.3,21,4.9
+1051,Employee_1051,49.0,New York,98410.0,Sales,2018-10-11,9.9,22,3.8
+1052,Employee_1052,52.0,Seattle,64503.0,Sales,2016-03-15,7.6,29,2.8
+1053,Employee_1053,30.0,Phoenix,93456.0,HR,2022-08-08,6.5,4,2.2
+1054,Employee_1054,50.0,San Francisco,145167.0,Finance,2018-01-24,7.3,8,2.1
+1055,Employee_1055,35.0,Seattle,127035.0,Sales,2023-03-08,9.3,20,2.7
+1056,Employee_1056,61.0,Seattle,53016.0,Marketing,2015-06-13,6.5,10,4.6
+1057,Employee_1057,62.0,San Francisco,47384.0,Engineering,2015-05-28,6.0,4,3.2
+1058,Employee_1058,43.0,Seattle,107320.0,HR,2024-11-10,5.6,2,4.2
+1059,Employee_1059,32.0,Boston,60072.0,Sales,2021-05-30,6.5,26,4.8
+1060,Employee_1060,44.0,New York,147239.0,Marketing,2015-07-14,8.9,16,3.2
+1061,Employee_1061,22.0,Chicago,125018.0,Sales,2016-10-24,7.4,1,2.6
+1062,Employee_1062,58.0,New York,85510.0,Sales,2016-04-24,6.1,23,3.6
+1063,Employee_1063,42.0,Seattle,93933.0,Finance,2015-05-03,5.8,0,4.7
+1064,Employee_1064,47.0,Boston,66826.0,Finance,2018-11-24,6.7,6,4.4
+1065,Employee_1065,57.0,Denver,113026.0,Finance,2022-07-09,9.7,29,2.2
+1066,Employee_1066,44.0,Seattle,70518.0,Marketing,2017-08-22,6.7,13,4.1
+1067,Employee_1067,22.0,Phoenix,69045.0,Sales,2024-08-24,9.9,4,3.7
+1068,Employee_1068,61.0,Boston,95876.0,Engineering,2022-06-01,7.4,18,4.7
+1069,Employee_1069,36.0,San Francisco,137446.0,HR,2023-09-11,5.9,27,2.4
+1070,Employee_1070,42.0,Boston,135102.0,Finance,2019-11-14,9.5,27,3.6
+1071,Employee_1071,30.0,San Francisco,96919.0,Finance,2019-01-25,7.3,10,4.6
+1072,Employee_1072,30.0,Portland,144441.0,Sales,2020-07-07,8.5,22,3.2
+1073,Employee_1073,31.0,Chicago,72103.0,Sales,2016-12-10,9.9,24,3.4
+1074,Employee_1074,47.0,Miami,81188.0,Marketing,2021-09-09,5.3,1,2.2
+1075,Employee_1075,62.0,Boston,50845.0,Marketing,2017-06-30,5.5,7,2.8
+1076,Employee_1076,56.0,Austin,131698.0,Finance,2018-09-22,8.6,8,3.0
+1077,Employee_1077,46.0,Phoenix,81674.0,Sales,2023-05-11,6.4,26,4.8
+1078,Employee_1078,47.0,Seattle,64337.0,Engineering,2023-10-19,5.9,2,2.8
+1079,Employee_1079,32.0,Phoenix,67313.0,HR,2021-06-22,5.2,1,3.4
+1080,Employee_1080,59.0,New York,71943.0,Sales,2019-10-01,5.1,6,4.0
+1081,Employee_1081,23.0,Miami,122949.0,Sales,2024-12-08,8.9,4,2.5
+1082,Employee_1082,28.0,New York,45276.0,Marketing,2019-12-29,5.7,20,3.5
+1083,Employee_1083,39.0,Portland,96151.0,HR,2024-11-07,7.3,25,4.2
+1084,Employee_1084,48.0,Miami,62611.0,Finance,2019-04-29,8.0,4,4.6
+1085,Employee_1085,55.0,Miami,149641.0,Sales,2024-07-04,7.1,19,3.9
+1086,Employee_1086,48.0,New York,56944.0,Finance,2016-11-11,5.1,12,4.0
+1087,Employee_1087,38.0,San Francisco,97887.0,Sales,2018-08-26,8.9,20,2.4
+1088,Employee_1088,64.0,New York,126442.0,Finance,2021-12-17,5.1,28,4.8
+1089,Employee_1089,45.0,Phoenix,94847.0,HR,2016-07-09,8.8,19,2.4
+1090,Employee_1090,46.0,San Francisco,103653.0,Marketing,2016-09-01,9.5,28,4.3
+1091,Employee_1091,28.0,Phoenix,131072.0,HR,2020-11-26,7.2,5,2.8
+1092,Employee_1092,,Portland,101622.0,Engineering,2016-01-07,7.7,19,4.8
+1093,Employee_1093,45.0,Seattle,72810.0,Marketing,2022-12-12,7.4,17,4.2
+1094,Employee_1094,54.0,Denver,122842.0,HR,2016-09-07,6.9,24,4.3
+1095,Employee_1095,50.0,San Francisco,55503.0,Engineering,2022-09-16,9.4,1,2.7
+1096,Employee_1096,64.0,Portland,129761.0,Sales,2020-03-29,9.5,24,3.3
+1097,Employee_1097,43.0,Austin,81976.0,Sales,2021-03-03,6.7,25,3.9
+1098,Employee_1098,47.0,Portland,56590.0,Finance,2017-04-26,8.1,5,4.3
+1099,Employee_1099,49.0,New York,55886.0,Marketing,2015-02-12,9.6,8,2.3
+1100,Employee_1100,42.0,New York,57866.0,Sales,2017-05-14,9.8,24,4.9
+1101,Employee_1101,28.0,Denver,111624.0,Marketing,2018-06-22,7.5,2,4.7
+1102,Employee_1102,38.0,Portland,113899.0,Sales,2024-03-12,7.3,0,2.8
+1103,Employee_1103,41.0,Chicago,77792.0,Finance,2018-10-10,6.4,0,4.5
+1104,Employee_1104,62.0,Seattle,54764.0,HR,2017-02-23,9.8,18,3.6
+1105,Employee_1105,41.0,New York,131156.0,Finance,2016-04-20,5.7,4,3.4
+1106,Employee_1106,43.0,Denver,87727.0,Engineering,2015-03-24,7.9,12,2.9
+1107,Employee_1107,49.0,Seattle,123471.0,Sales,2018-02-07,6.4,18,3.7
+1108,Employee_1108,61.0,Portland,53068.0,Engineering,2021-02-15,6.4,11,4.2
+1109,Employee_1109,28.0,Portland,52295.0,Engineering,2017-03-10,7.0,15,3.2
+1110,Employee_1110,22.0,Miami,86160.0,Marketing,2017-07-24,10.0,24,3.9
+1111,Employee_1111,53.0,Denver,56390.0,Sales,2021-04-17,5.3,24,4.1
+1112,Employee_1112,34.0,New York,65131.0,Engineering,2021-05-27,7.9,18,4.1
+1113,Employee_1113,51.0,Chicago,139754.0,HR,2019-07-27,5.4,2,2.2
+1114,Employee_1114,44.0,Portland,120969.0,Engineering,2023-12-17,5.8,11,4.6
+1115,Employee_1115,40.0,Chicago,60038.0,HR,2015-11-22,7.2,29,3.4
+1116,Employee_1116,53.0,Portland,97327.0,Marketing,2019-03-15,7.6,4,2.8
+1117,Employee_1117,51.0,New York,138718.0,Engineering,2024-07-12,6.3,1,2.7
+1118,Employee_1118,50.0,Seattle,122064.0,Finance,2020-06-08,6.6,21,3.4
+1119,Employee_1119,50.0,Boston,66281.0,Marketing,2020-05-18,5.4,6,4.7
+1120,Employee_1120,51.0,Seattle,99189.0,HR,2017-04-16,6.5,12,3.1
+1121,Employee_1121,37.0,Portland,93511.0,Marketing,2016-05-22,9.8,24,4.2
+1122,Employee_1122,61.0,Phoenix,53605.0,Engineering,2022-08-10,9.7,14,2.3
+1123,Employee_1123,40.0,Boston,145318.0,Sales,2020-10-20,6.7,21,3.4
+1124,Employee_1124,39.0,Boston,46381.0,Sales,2018-06-24,7.9,2,5.0
+1125,Employee_1125,22.0,Chicago,111634.0,HR,2016-10-02,9.5,27,4.3
+1126,Employee_1126,35.0,Denver,64810.0,HR,2023-03-07,5.0,20,2.6
+1127,Employee_1127,23.0,Chicago,69322.0,Sales,2020-02-22,9.1,19,3.5
+1128,Employee_1128,49.0,Chicago,,HR,2016-08-30,9.7,4,2.7
+1129,Employee_1129,51.0,Phoenix,77955.0,Marketing,2020-05-12,5.5,23,3.2
+1130,Employee_1130,59.0,Seattle,106388.0,Finance,2016-07-19,5.8,7,4.3
+1131,Employee_1131,25.0,Seattle,55207.0,Finance,2018-09-29,9.8,21,4.3
+1132,Employee_1132,22.0,Austin,132329.0,Marketing,2020-10-02,7.7,0,2.7
+1133,Employee_1133,29.0,Portland,112628.0,Finance,2019-10-20,5.1,7,4.8
+1134,Employee_1134,50.0,Phoenix,73220.0,Engineering,2022-01-19,6.3,23,3.8
+1135,Employee_1135,60.0,Austin,129050.0,Marketing,2022-04-12,7.2,17,3.1
+1136,Employee_1136,24.0,New York,148546.0,HR,2024-11-12,8.5,19,3.5
+1137,Employee_1137,53.0,Portland,119085.0,Marketing,2019-05-01,8.7,27,3.8
+1138,Employee_1138,31.0,Portland,67031.0,Sales,2020-06-09,10.0,15,3.7
+1139,Employee_1139,31.0,Miami,115721.0,HR,2021-02-18,6.4,17,3.5
+1140,Employee_1140,40.0,Miami,125807.0,Sales,2020-10-06,7.7,19,3.5
+1141,Employee_1141,55.0,San Francisco,116312.0,HR,2024-08-09,7.7,11,2.5
+1142,Employee_1142,54.0,San Francisco,104766.0,Finance,2023-09-18,7.0,12,4.4
+1143,Employee_1143,44.0,Chicago,57449.0,Marketing,2015-05-09,5.8,12,3.6
+1144,Employee_1144,49.0,New York,134833.0,Engineering,2020-02-16,9.9,9,2.4
+1145,Employee_1145,53.0,Boston,101699.0,HR,2016-12-06,9.3,6,4.3
+1146,Employee_1146,28.0,Boston,126253.0,HR,2017-05-01,7.5,24,4.8
+1147,Employee_1147,50.0,Miami,149769.0,Sales,2024-04-20,8.0,13,4.8
+1148,Employee_1148,29.0,Miami,91092.0,Finance,2015-01-08,6.1,29,3.1
+1149,Employee_1149,22.0,Miami,108671.0,Sales,2020-09-07,7.7,23,2.4
+1150,Employee_1150,24.0,Phoenix,55350.0,Sales,2018-02-09,8.5,15,3.6
+1151,Employee_1151,45.0,Denver,141158.0,Finance,2023-03-14,7.6,14,2.3
+1152,Employee_1152,44.0,San Francisco,145859.0,Engineering,2020-12-18,10.0,11,4.8
+1153,Employee_1153,29.0,Phoenix,113487.0,Sales,2021-02-13,8.1,8,2.6
+1154,Employee_1154,58.0,Seattle,62622.0,Sales,2019-08-26,6.9,7,2.8
+1155,Employee_1155,24.0,Boston,115263.0,HR,2022-07-19,8.9,17,3.2
+1156,Employee_1156,54.0,Portland,98117.0,Finance,2019-02-07,5.9,22,3.1
+1157,Employee_1157,49.0,San Francisco,148990.0,Marketing,2024-05-28,6.9,17,4.4
+1158,Employee_1158,29.0,Austin,103394.0,Engineering,2023-12-20,6.7,12,3.4
+1159,Employee_1159,55.0,Seattle,147005.0,Engineering,2021-03-09,7.2,27,2.5
+1160,Employee_1160,56.0,San Francisco,146084.0,Finance,2019-07-03,8.9,26,2.8
+1161,Employee_1161,53.0,Phoenix,68782.0,HR,2015-10-03,7.4,17,3.5
+1162,Employee_1162,45.0,New York,73454.0,HR,2023-08-11,9.0,14,2.4
+1163,Employee_1163,35.0,Portland,112904.0,Finance,2019-08-30,7.9,3,3.8
+1164,Employee_1164,53.0,San Francisco,60592.0,HR,2019-12-01,6.7,16,3.7
+1165,Employee_1165,64.0,Denver,67173.0,Engineering,2015-08-31,9.0,4,4.1
+1166,Employee_1166,37.0,Miami,78204.0,Engineering,2023-09-09,6.2,21,4.8
+1167,Employee_1167,25.0,Miami,80596.0,Marketing,2023-04-23,6.1,15,4.7
+1168,Employee_1168,58.0,Portland,79324.0,Finance,2022-06-25,7.5,8,4.8
+1169,Employee_1169,42.0,Phoenix,106202.0,Sales,2015-06-20,6.3,9,2.7
+1170,Employee_1170,35.0,Miami,134400.0,Sales,2016-10-14,5.0,23,2.4
+1171,Employee_1171,52.0,San Francisco,75750.0,Marketing,2020-04-16,8.2,17,2.9
+1172,Employee_1172,39.0,Austin,121112.0,Marketing,2021-02-13,7.6,16,4.7
+1173,Employee_1173,28.0,Boston,61566.0,HR,2024-08-13,7.2,17,4.9
+1174,Employee_1174,31.0,Boston,52190.0,Marketing,2018-01-14,9.8,6,4.6
+1175,Employee_1175,28.0,Seattle,133607.0,Marketing,2019-02-08,7.9,3,2.3
+1176,Employee_1176,54.0,Chicago,83333.0,Sales,2020-09-30,9.3,25,4.8
+1177,Employee_1177,44.0,New York,125905.0,HR,2020-11-28,5.7,4,3.3
+1178,Employee_1178,42.0,Portland,134571.0,Marketing,2020-05-26,7.8,27,2.0
+1179,Employee_1179,40.0,Seattle,46589.0,Marketing,2023-01-03,9.3,22,3.3
+1180,Employee_1180,40.0,Chicago,70235.0,HR,2017-12-02,7.9,15,2.1
+1181,Employee_1181,57.0,Phoenix,45159.0,Finance,2021-03-08,8.6,2,3.6
+1182,Employee_1182,50.0,Denver,57145.0,HR,2020-07-28,6.9,25,3.0
+1183,Employee_1183,39.0,Denver,125909.0,Sales,2023-12-16,5.5,17,3.4
+1184,Employee_1184,23.0,New York,76921.0,Finance,2017-05-07,7.3,28,3.8
+1185,Employee_1185,22.0,Miami,149859.0,Engineering,2022-04-28,7.0,22,4.6
+1186,Employee_1186,26.0,San Francisco,61237.0,HR,2017-11-15,9.3,20,4.0
+1187,Employee_1187,41.0,Seattle,53244.0,Sales,2015-10-26,6.2,13,3.3
+1188,Employee_1188,32.0,Seattle,59743.0,Finance,2023-08-15,9.8,14,4.5
+1189,Employee_1189,63.0,Portland,142102.0,HR,2017-07-12,9.8,16,4.7
+1190,Employee_1190,23.0,Portland,91101.0,Marketing,2015-05-17,6.2,0,2.4
+1191,Employee_1191,24.0,Denver,129227.0,HR,2017-11-09,6.7,24,3.6
+1192,Employee_1192,44.0,Denver,144532.0,Engineering,2021-10-23,9.5,20,2.9
+1193,Employee_1193,33.0,Austin,101378.0,HR,2015-07-30,9.8,16,2.1
+1194,Employee_1194,41.0,Austin,116126.0,Finance,2022-08-31,7.2,22,4.0
+1195,Employee_1195,26.0,Miami,101071.0,Finance,2019-04-24,6.6,24,4.6
+1196,Employee_1196,58.0,Austin,116121.0,HR,2021-10-18,7.6,10,2.5
+1197,Employee_1197,59.0,San Francisco,119763.0,Finance,2017-02-18,8.4,16,4.4
+1198,Employee_1198,51.0,San Francisco,138814.0,Marketing,2018-05-15,6.4,25,4.6
+1199,Employee_1199,30.0,Seattle,149350.0,HR,2021-10-22,8.7,13,4.7
+1200,Employee_1200,55.0,Boston,57237.0,Marketing,2019-12-08,5.3,28,2.8
